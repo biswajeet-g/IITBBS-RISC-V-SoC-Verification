@@ -1,1 +1,1 @@
-# IITBBS26_Winternship_23BECF84
+# IITBBS26-RISC-V-SoC-Verification
