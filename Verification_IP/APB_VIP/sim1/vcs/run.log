@@ -1,0 +1,36 @@
+Command: /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/APB_VIP/sim1/vcs/./simv -l run.log
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version W-2024.09-SP2-8_Full64; Runtime version W-2024.09-SP2-8_Full64;  Dec 19 10:55 2026
+1) write
+  SETUP  W=1 addr=00 wdata=11223344 strb=1111 ready=1 err=0
+  ACCESS W=1 addr=00 wdata=11223344 strb=1111 ready=1 err=0
+2) read back
+  SETUP  W=0 addr=00 wdata=00000000 strb=0000 ready=1 err=0
+  ACCESS W=0 addr=00 wdata=00000000 strb=0000 ready=1 err=0
+  read data = 11223344, error = 0
+3) write byte 1
+  SETUP  W=1 addr=00 wdata=0000aa00 strb=0010 ready=1 err=0
+  ACCESS W=1 addr=00 wdata=0000aa00 strb=0010 ready=1 err=0
+4) read back
+  SETUP  W=0 addr=00 wdata=00000000 strb=0000 ready=1 err=0
+  ACCESS W=0 addr=00 wdata=00000000 strb=0000 ready=1 err=0
+  read data = 1122aa44, error = 0
+5) slow register
+  SETUP  W=1 addr=0c wdata=cafef00d strb=1111 ready=0 err=0
+  ACCESS W=1 addr=0c wdata=cafef00d strb=1111 ready=0 err=0
+  ACCESS W=1 addr=0c wdata=cafef00d strb=1111 ready=1 err=0
+6) bad address
+  SETUP  W=0 addr=40 wdata=00000000 strb=0000 ready=1 err=0
+  ACCESS W=0 addr=40 wdata=00000000 strb=0000 ready=1 err=1
+  read data = 00000000, error = 1
+$finish called from file "../../testb_apb/tb_apb.v", line 50.
+$finish at simulation time                  235
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 235 ns
+CPU Time:      0.100 seconds;       Data structure size:   0.0Mb
+Sat Dec 19 10:55:40 2026
+Command: vcs -full64 -sverilog -timescale=1ns/1ns -debug_access*all -ntb_opts uvm-1.2 \
+../../rtl_apb/apb_slave.v ../../testb_apb/apb_if.sv ../../testb_apb/apb_pkg.sv ../../testb_apb/tb_top.sv \
++incdi+../../testb_apb -top tb_top -o simv -l compile.log ./simv +UVM_TESTNAME=apb_base_test \
++UVM_VERBOSITY=UVM_MEDIUM -l run.log

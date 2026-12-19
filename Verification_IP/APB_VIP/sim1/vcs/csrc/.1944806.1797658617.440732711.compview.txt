@@ -1,0 +1,6 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1797658617.662123069, "rt":1.86, "ut":0.22, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1797658617.440011203}
+{"VCS_COMP_END_TIME": 1797658619.553595206}
+{"vcs1": {"peak_mem": 308504}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ns -debug_access*all -ntb_opts uvm-1.2 ../../rtl_apb/apb_slave.v ../../testb_apb/apb_if.sv ../../testb_apb/apb_pkg.sv ../../testb_apb/tb_top.sv +incdi+../../testb_apb -top tb_top -o simv -l compile.log"}
