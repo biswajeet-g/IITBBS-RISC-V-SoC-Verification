@@ -1,0 +1,3 @@
+Command Line: /cad/synopsys/verdi/W-2024.09-SP2-8/platform/LINUXAMD64/bin/Novas -ssf apb.vcd
+uname(Linux cdsl19.cdsl.iitbbs.ac.in 5.14.0-503.11.1.el9_5.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Sep 30 11:54:45 EDT 2024 x86_64)
+au time 365.982730 6.150935 1.245425 delta 276389888 276389888 total 1129021440 1129021440

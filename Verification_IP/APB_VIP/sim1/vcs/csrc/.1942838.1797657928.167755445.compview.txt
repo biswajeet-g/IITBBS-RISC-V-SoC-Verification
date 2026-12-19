@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1797657928.322638840, "rt":1.49, "ut":0.07, "st":0.04}}
+{"vcselab":{"timestamp_begin":1797657929.853787777, "rt":1.41, "ut":0.06, "st":0.01}}
+{"link":{"timestamp_begin":1797657931.292603632, "rt":0.11, "ut":0.06, "st":0.04}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1797657928.166911314}
+{"VCS_COMP_END_TIME": 1797657931.461103723}
+{"vcs1": {"peak_mem": 304236}}
+{"vcselab": {"peak_mem": 157596}}
+{"VCS_USER_OPTIONS": "-full64 -sverilog -timescale=1ns/1ns -debug_access*all ../../rtl_apb//apb_slave.v ../../rtl_apb/apb_master.v ../../testb_apb/tb_apb.v -top tb_apb -o simv -l compile.log"}
