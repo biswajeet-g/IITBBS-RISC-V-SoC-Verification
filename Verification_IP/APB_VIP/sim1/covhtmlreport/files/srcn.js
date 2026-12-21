@@ -1,0 +1,2 @@
+var g_data = ["","../testb_apb/apb_if.sv","../testb_apb/apb_pkg.sv","../testb_apb/apb_scoreboard.sv","../testb_apb/apb_seq_item.sv","../testb_apb/apb_driver.sv","../testb_apb/apb_monitor.sv","../testb_apb/apb_agent.sv","../testb_apb/apb_env.sv","../testb_apb/apb_seqs.sv","../testb_apb/apb_test.sv","../testb_apb/tb_top.sv","../rtl_apb/apb_slave.v"];
+processSrcNamesData(g_data);

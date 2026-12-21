@@ -20,3 +20,21 @@ class apb_wr_rd_seq extends uvm_sequence #(apb_seq_item);
     finish_item(tr);
   endtask
 endclass
+
+class apb_rand_seq extends uvm_sequence #(apb_seq_item);
+  `uvm_object_utils(apb_rand_seq)
+  int num_txns = 40;
+
+  function new(string name = "apb_rand_seq");
+    super.new(name);
+  endfunction
+
+  task body();
+    repeat (num_txns) begin
+      apb_seq_item tr = apb_seq_item::type_id::create("tr");
+      start_item(tr);
+      assert(tr.randomize());
+      finish_item(tr);
+    end
+  endtask
+endclass

@@ -21,6 +21,7 @@ class apb_driver extends uvm_driver #(apb_seq_item);
     vif.drv_cb.PWRITE  <= 1'b0;
     vif.drv_cb.PADDR   <= '0;
     vif.drv_cb.PWDATA  <= '0;
+    vif.drv_cb.PSTRB <= 4'h0;
 
     // Wait until active-LOW reset is released
     @(posedge vif.PRESETn);
@@ -40,8 +41,13 @@ class apb_driver extends uvm_driver #(apb_seq_item);
     vif.drv_cb.PENABLE <= 1'b0;
     vif.drv_cb.PWRITE  <= tr.write;
     vif.drv_cb.PADDR   <= tr.addr;
-    if (tr.write)
+    if (tr.write) begin 
       vif.drv_cb.PWDATA <= tr.data;
+      vif.drv_cb.PSTRB <= 4'hF;
+    end 
+    else begin
+      vif.drv_cb.PSTRB  <= 4'h0;
+    end
 
     // ACCESS phase (PSEL=1, PENABLE=1)
     @(vif.drv_cb);

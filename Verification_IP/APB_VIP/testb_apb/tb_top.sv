@@ -32,6 +32,7 @@ module tb_top;
     .PWDATA  (intf.PWDATA),
     .PRDATA  (intf.PRDATA),
     .PREADY  (intf.PREADY),
+    .PSTRB   (intf.PSTRB),
     .PSLVERR (intf.PSLVERR)
   );
 

@@ -1,0 +1,12 @@
+# vsim -c -voptargs="+acc" work.tb_top "+UVM_TESTNAME=apb_base_test" -do "run -all; quit -f" 
+# Start time: 13:12:53 on Dec 21,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
+# ** Error: (vopt-13130) Failed to find design unit 'tb_top'.
+#         Searched libraries:
+#             work
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=1.
+# Error loading design
+# End time: 13:12:53 on Dec 21,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 1
