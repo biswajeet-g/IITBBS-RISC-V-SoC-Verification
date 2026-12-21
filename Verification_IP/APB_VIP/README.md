@@ -157,6 +157,30 @@ Keep the testbench first so that its `timescale` applies to the other files.
   read data = 00000000, error = 1
 ```
 
+### Final Report
+```
+# QuestaSim-64 vcover 2023.4_5 Coverage Utility 2025.06 Jun 12 2025
+# Start time: 15:10:59 on Dec 21,2026
+# vcover report -summary apb_uvm.ucdb 
+# Coverage Report Totals BY INSTANCES: Number of Instances 5
+# 
+#     Enabled Coverage              Bins      Hits    Misses    Weight  Coverage
+#     ----------------              ----      ----    ------    ------  --------
+#     Assertions                       3         3         0         1   100.00%
+#     Branches                       181        30       151         1    16.57%
+#     Conditions                      34         7        27         1    20.58%
+#     Covergroups                      1        na        na         1   100.00%
+#         Coverpoints/Crosses          4        na        na         1        na
+#             Covergroup Bins         19        19         0         1   100.00%
+#     Expressions                     11        10         1         1    90.90%
+#     Statements                     268       122       146         1    45.52%
+#     Toggles                        456       322       134         1    70.61%
+# Total coverage (filtered view): 63.45%
+# 
+# End time: 15:10:59 on Dec 21,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+```
+
 ### Conclusion
 
 All six transfers behaved as intended: data written was read back, the byte strobe changed one byte, the slow register added one cycle and the bad address raised an error. This was checked by reading the log and waveform.
