@@ -2,6 +2,8 @@
 module uart_uvm_top;
   import uvm_pkg::*;
   import uart_pkg::*;
+  `include "uvm_macros.svh"
+  `include "uvm_macros.svh"
   `include "uart_base_seq.sv"
   `include "uart_base_test.sv"
 

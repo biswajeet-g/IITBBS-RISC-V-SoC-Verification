@@ -31,12 +31,13 @@ class uart_scoreboard extends uvm_scoreboard;
   endfunction
 
   function void write_tx_out(uart_seq_item tr);
+    byte exp;
     if (tx_exp_q.size() == 0) begin
       `uvm_error("SB_TX_UNEXP", $sformatf("Unexpected TX serial byte 0x%02h", tr.data))
       tx_fail++;
       return;
     end
-    byte exp = tx_exp_q.pop_front();
+    exp = tx_exp_q.pop_front();
     if (tr.data === exp && !tr.frame_err_obs) begin
       tx_pass++;
     end else begin
@@ -51,13 +52,15 @@ class uart_scoreboard extends uvm_scoreboard;
   endfunction
 
   function void write_rx_out(uart_seq_item tr);
+    byte exp;
+    bit  exp_err;
     if (rx_exp_q.size() == 0) begin
       `uvm_error("SB_RX_UNEXP", $sformatf("Unexpected RX parallel byte 0x%02h ferr=%0b", tr.data, tr.frame_err_obs))
       rx_fail++;
       return;
     end
-    byte exp     = rx_exp_q.pop_front();
-    bit  exp_err = rx_err_exp_q.pop_front();
+    exp     = rx_exp_q.pop_front();
+    exp_err = rx_err_exp_q.pop_front();
     if (exp_err && tr.frame_err_obs) begin
       rx_pass++;
     end else if (!exp_err && !tr.frame_err_obs && tr.data === exp) begin

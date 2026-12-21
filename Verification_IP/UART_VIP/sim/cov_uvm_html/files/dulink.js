@@ -1,0 +1,2 @@
+var g_data = {"1":["work.uart_if",98.00,1],"2":["work.uart_pkg",41.22,1],"6":["work.uart_rx",96.88,1],"4":["work.uart_top",98.00,1],"5":["work.uart_tx",97.89,1],"3":["work.uart_uvm_top",50.21,1]};
+processDuLinks(g_data);

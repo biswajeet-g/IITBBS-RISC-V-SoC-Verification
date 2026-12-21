@@ -1,0 +1,2 @@
+var g_data = ["","../env/uart_if.sv","../env/uart_pkg.sv","../env/uart_cfg.sv","../env/uart_seq_item.sv","../env/uart_sequencer.sv","../env/uart_driver.sv","../env/uart_monitor.sv","../env/uart_agent.sv","../env/uart_scoreboard.sv","../env/uart_coverage.sv","../env/uart_env.sv","../tests/uart_uvm_top.sv","../tests/uart_base_seq.sv","../tests/uart_base_test.sv","../rtl/uart_top.v","../rtl/uart_tx.v","../rtl/uart_rx.v"];
+processSrcNamesData(g_data);
