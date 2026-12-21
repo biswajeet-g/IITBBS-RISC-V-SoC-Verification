@@ -33,6 +33,8 @@ module apb_master (                             // start of the hardware block
             done <= 0;                          // done lasts one clock only
             case (state)                        // act according to the state
                 IDLE: if (start) begin          // a request arrived
+                    err <= 0;
+                    done <= 0; 
                     PSEL   <= 1;                // choose the slave
                     PWRITE <= wr;               // put direction on the bus
                     PADDR  <= addr;             // put address on the bus
@@ -45,7 +47,8 @@ module apb_master (                             // start of the hardware block
                     state   <= ACCESS;          // go to access phase
                 end                             // end of the block above
                 ACCESS: if (PREADY) begin       // wait here until slave is ready
-                    rdata   <= PRDATA;          // capture read data
+                    if (!PWRITE)
+                        rdata   <= PRDATA;          // capture read data
                     err     <= PSLVERR;         // capture error flag
                     done    <= 1;               // tell the user it is over
                     PSEL    <= 0;               // release the slave

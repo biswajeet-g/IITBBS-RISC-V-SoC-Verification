@@ -22,7 +22,7 @@ module tb_top;
   apb_if intf (.PCLK(PCLK), .PRESETn(PRESETn));
 
   // Instantiate your DUT (update module/port names to match your rtl_apb/)
-  apb_slave_dut dut (
+  apb_slave dut (
     .PCLK    (intf.PCLK),
     .PRESETn (intf.PRESETn),
     .PADDR   (intf.PADDR),

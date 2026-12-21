@@ -1,0 +1,14 @@
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# ** Error: couldn't open "<<": no such file or directory
+# Error in macro ./run.do line 3
+# couldn't open "<<": no such file or directory
+#     while executing
+# "error $fh"
+#     (procedure "getfile" line 3)
+#     invoked from within
+# "getfile $a"
+#     (procedure "cat" line 6)
+#     invoked from within
+# "cat << 'EOF' > run.do"

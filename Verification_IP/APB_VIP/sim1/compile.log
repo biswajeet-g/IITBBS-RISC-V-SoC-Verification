@@ -1,0 +1,4 @@
+Command: vcs -fullh4 -sverilog -ntb_opts uvm-1.2 -debug_access+all -timescale=1ns/1ps \
++incdir+../testb_apb ../rtl_apb/apb_slave.v ../testb_apb/apb_if.sv ../testb_apb/apb_pkg.sv \
+../testb_apb/tb_top.sv -l compile.log
+CPU time: .023 seconds to compile
