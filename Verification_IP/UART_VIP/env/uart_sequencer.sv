@@ -1,0 +1,1 @@
+typedef uvm_sequencer #(uart_seq_item) uart_sequencer;
