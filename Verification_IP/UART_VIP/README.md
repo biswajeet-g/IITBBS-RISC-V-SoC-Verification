@@ -464,20 +464,6 @@ vcs -full64 -sverilog -debug_access+all -f uart.f tb/uart_tb.sv -o sim/simv
 ./sim/simv
 ```
 
-### Verilator (free, optional)
-
-```bash
-make verilator        # needs Verilator 5.x
-```
-
-### Useful options
-
-| Option                      | Meaning                                             |
-| --------------------------- | --------------------------------------------------- |
-| `DEFS="+define+REAL_BAUD"`  | use `CLKS_PER_BIT = 868` (real 115200 timing, slower sim) |
-| `DEFS="+define+NO_SVA"`     | switch the assertions off (if a tool cannot handle them) |
-
-Example: `make questa DEFS="+define+REAL_BAUD"`
 
 ### Waveforms
 
@@ -488,6 +474,30 @@ The testbench always writes `uart_tb.vcd` (a plain-text waveform file).
 * **Free option:** GTKWave (`gtkwave uart_tb.vcd`).
 
 ---
+### Final Report
+
+```
+QuestaSim-64 vcover 2023.4_5 Coverage Utility 2025.06 Jun 12 2025
+Start time: 16:46:53 on Dec 21,2026
+vcover report -summary uart_uvm.ucdb 
+Coverage Report Totals BY INSTANCES: Number of Instances 6
+
+    Enabled Coverage              Bins      Hits    Misses    Weight  Coverage
+    ----------------              ----      ----    ------    ------  --------
+    Assertions                       3         3         0         1   100.00%
+    Branches                       205        58       147         1    28.29%
+    Conditions                      45        12        33         1    26.66%
+    Covergroups                      1        na        na         1    77.14%
+        Coverpoints/Crosses          5        na        na         1        na
+            Covergroup Bins         28        16        12         1    57.14%
+    Expressions                      5         4         1         1    80.00%
+    Statements                     366       237       129         1    64.75%
+    Toggles                        204       201         3         1    98.52%
+Total coverage (filtered view): 67.91%
+
+End time: 16:46:53 on Dec 21,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+```
 
 ## 11. How to read the waveforms
 
