@@ -59,7 +59,7 @@ GPIO_interface/
 ├── README.md
 ├── gpio_waveform.png         QuestaSim waveform capture
 ├── rtl_gpio/
-│   └── gpio_apb.sv           the DUT: APB GPIO with interrupts
+│   └── gpio_apb.v           the DUT: APB GPIO with interrupts
 ├── testb_gpio/
 │   ├── gpio_uvm_top.sv       clock, reset, DUT, interface, run_test()
 │   ├── gpio_if.sv            pad signals, clocking blocks, modports
