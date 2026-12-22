@@ -27,14 +27,15 @@ module tb_soc_top;
 
   // Instantiate all 5 VIP interfaces
   ahb_if  u_ahb_if  (.hclk(clk), .hresetn(rst_n));
-  apb_if  u_apb_if  (.pclk(clk), .presetn(rst_n));
-  gpio_if u_gpio_if (.pclk(clk), .presetn(rst_n));
+  apb_if  u_apb_if  (.PCLK(clk), .PRESETn(rst_n));
+  gpio_if u_gpio_if (.clk_i(clk), .rst_ni(rst_n));
   spi_if  u_spi_if  (.pclk(clk), .presetn(rst_n));
-  uart_if u_uart_if (.clk(clk),  .rst_n(rst_n));
+  uart_if u_uart_if (.clk_i(clk), .rst_ni(rst_n));
+
 
   // Optional loopback stubs for pre-DUT bring-up
   assign u_spi_if.miso = u_spi_if.mosi;
-  assign u_uart_if.rx  = u_uart_if.tx;
+  assign u_uart_if.uart_rx_i = u_uart_if.uart_tx_o;
 
   // -------------------------------------------------------------------
   // Instantiate your neumann RISC-V SoC DUT here when ready:
@@ -52,12 +53,19 @@ module tb_soc_top;
   // -------------------------------------------------------------------
 
   initial begin
-    // Pass virtual interfaces to each VIP via config_db
+    uart_cfg u_uart_cfg;
+
+    // Pass virtual interfaces to all 5 VIPs
     uvm_config_db#(virtual ahb_if)::set(null, "*", "vif", u_ahb_if);
     uvm_config_db#(virtual apb_if)::set(null, "*", "vif", u_apb_if);
-    uvm_config_db#(virtual gpio_if)::set(null, "*", "vif", u_gpio_if);
+    uvm_config_db#(virtual gpio_if.DRV)::set(null, "*", "vif", u_gpio_if.DRV);
+    uvm_config_db#(virtual gpio_if.MON)::set(null, "*", "vif", u_gpio_if.MON);
     uvm_config_db#(virtual spi_if)::set(null, "*", "vif", u_spi_if);
     uvm_config_db#(virtual uart_if)::set(null, "*", "vif", u_uart_if);
+
+    // Create and pass UART configuration object required by uart_driver & uart_monitor
+    u_uart_cfg = uart_cfg::type_id::create("u_uart_cfg");
+    uvm_config_db#(uart_cfg)::set(null, "*", "cfg", u_uart_cfg);
 
     run_test("soc_base_test");
   end

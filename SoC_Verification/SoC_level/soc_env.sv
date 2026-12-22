@@ -29,14 +29,11 @@ class soc_env extends uvm_env;
 
   virtual function void connect_phase(uvm_phase phase);
     super.connect_phase(phase);
-    // Connect each VIP agent's sequencer to the virtual sequencer.
-    // Note: if any VIP uses a different handle name (e.g. .ag.sqr instead of .agent.seqr),
-    // update that single line to match the VIP's *_env.sv / *_agent.sv.
-    m_vseqr.ahb_seqr  = m_ahb_env.agent.seqr;
-    m_vseqr.apb_seqr  = m_apb_env.agent.seqr;
-    m_vseqr.gpio_seqr = m_gpio_env.agent.seqr;
-    m_vseqr.spi_seqr  = m_spi_env.agent.seqr;
-    m_vseqr.uart_seqr = m_uart_env.agent.seqr;
+    m_vseqr.ahb_seqr  = m_ahb_env.sqr;
+    m_vseqr.apb_seqr  = m_apb_env.agt.sqr;
+    m_vseqr.gpio_seqr = m_gpio_env.agt.sqr;
+    m_vseqr.spi_seqr  = m_spi_env.agt.seqr;
+    m_vseqr.uart_seqr = m_uart_env.agt.sqr;
   endfunction
 endclass
 

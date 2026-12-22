@@ -12,7 +12,10 @@ package soc_pkg;
   import spi_pkg::*;
   import uart_pkg::*;
 
+
   // Include SoC-level UVM components in dependency order
+  `include "uart_base_seq.sv"
+
   `include "soc_vseqr.sv"
   `include "soc_env.sv"
   `include "soc_base_vseq.sv"

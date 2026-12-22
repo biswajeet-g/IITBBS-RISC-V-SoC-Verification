@@ -1,0 +1,43 @@
+# //  Questa Sim-64
+# //  Version 2023.4_5 linux_x86_64 Jun 12 2025
+# //
+# //  Copyright 1991-2025 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# soc_uvm.wlf opened as dataset "soc_uvm"
+add wave -position end  soc_uvm:/tb_soc_top/clk
+add wave -position end  soc_uvm:/tb_soc_top/rst_n
+add wave -position end  soc_uvm:/tb_soc_top/u_ahb_if/hclk
+add wave -position end  soc_uvm:/tb_soc_top/u_ahb_if/hresetn
+add wave -position end  soc_uvm:/tb_soc_top/u_ahb_if/htrans
+add wave -position end  soc_uvm:/tb_soc_top/u_ahb_if/hwrite
+add wave -position end  soc_uvm:/tb_soc_top/u_ahb_if/haddr
+add wave -position end  soc_uvm:/tb_soc_top/u_ahb_if/hwdata
+add wave -position end  soc_uvm:/tb_soc_top/u_ahb_if/hrdata
+add wave -position end  soc_uvm:/tb_soc_top/u_apb_if/PCLK
+add wave -position end  soc_uvm:/tb_soc_top/u_apb_if/PRESETn
+add wave -position end  soc_uvm:/tb_soc_top/u_apb_if/PADDR
+add wave -position end  soc_uvm:/tb_soc_top/u_apb_if/PSEL
+add wave -position end  soc_uvm:/tb_soc_top/u_apb_if/PENABLE
+add wave -position end  soc_uvm:/tb_soc_top/u_apb_if/PWRITE
+add wave -position end  soc_uvm:/tb_soc_top/u_apb_if/PWDATA
+add wave -position end  soc_uvm:/tb_soc_top/u_spi_if/sclk
+add wave -position end  soc_uvm:/tb_soc_top/u_spi_if/cs_n
+add wave -position end  soc_uvm:/tb_soc_top/u_spi_if/mosi
+add wave -position end  soc_uvm:/tb_soc_top/u_spi_if/miso
+add wave -position end  soc_uvm:/tb_soc_top/u_gpio_if/clk_i
+add wave -position end  soc_uvm:/tb_soc_top/u_gpio_if/rst_ni
+add wave -position end  soc_uvm:/tb_soc_top/u_uart_if/tx_valid_i
+add wave -position end  soc_uvm:/tb_soc_top/u_uart_if/rx_valid_o
+add wave -position end  soc_uvm:/tb_soc_top/u_uart_if/rx_data_o
+add wave -position end  soc_uvm:/tb_soc_top/u_uart_if/uart_tx_o
+add wave -position end  soc_uvm:/tb_soc_top/u_uart_if/uart_rx_i
+find drivers -source -time {1011909903.906 ns} -chasex soc_uvm:/tb_soc_top/u_uart_if/rx_valid_o

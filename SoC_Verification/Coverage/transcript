@@ -1,0 +1,28 @@
+# do merge_cov.do
+# QuestaSim-64 vcover 2023.4_5 Coverage Utility 2025.06 Jun 12 2025
+# Start time: 16:02:45 on Dec 22,2026
+# vcover merge merged_soc.ucdb soc_cov.ucdb ../../Verification_IP/AHB_Lite_VIP/sim/ahb_cov.ucdb ../../Verification_IP/APB_VIP/sim1/apb_uvm.ucdb ../../Verification_IP/GPIO_interface/sim/gpio_cov.ucdb ../../Verification_IP/SPI_VIP/sim/spi_cov.ucdb ../../Verification_IP/UART_VIP/sim/uart_uvm.ucdb 
+# QuestaSim-64 vcover 2023.4_5 Coverage Utility 2025.06 Jun 12 2025
+# Merging file soc_cov.ucdb
+# Merging file ../../Verification_IP/AHB_Lite_VIP/sim/ahb_cov.ucdb
+# Merging file ../../Verification_IP/APB_VIP/sim1/apb_uvm.ucdb
+# Merging file ../../Verification_IP/GPIO_interface/sim/gpio_cov.ucdb
+# Merging file ../../Verification_IP/SPI_VIP/sim/spi_cov.ucdb
+# Merging file ../../Verification_IP/UART_VIP/sim/uart_uvm.ucdb
+# Writing merged result to merged_soc.ucdb
+# 
+# End time: 16:02:46 on Dec 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vcover 2023.4_5 Coverage Utility 2025.06 Jun 12 2025
+# Start time: 16:02:46 on Dec 22,2026
+# vcover report -html -htmldir merged_cov_html merged_soc.ucdb 
+# ** Warning: (vcover-19053) Option '-htmldir' has been deprecated. Please use option '-output' instead.
+# 
+# End time: 16:02:49 on Dec 22,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vcover 2023.4_5 Coverage Utility 2025.06 Jun 12 2025
+# Start time: 16:03:37 on Dec 22,2026
+# vcover report -html -output merged_cov_html merged_soc.ucdb 
+# 
+# End time: 16:03:40 on Dec 22,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 0

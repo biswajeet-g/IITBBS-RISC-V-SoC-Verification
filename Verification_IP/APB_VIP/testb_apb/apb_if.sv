@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 interface apb_if (input logic PCLK, input logic PRESETn);
   // 'logic' replaces both Verilog 'reg' and 'wire'
   logic [31:0] PADDR;

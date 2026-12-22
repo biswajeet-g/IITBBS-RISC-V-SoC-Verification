@@ -4,9 +4,11 @@
 class soc_vseqr extends uvm_sequencer;
   `uvm_component_utils(soc_vseqr)
 
-  // Handles to your existing VIP sequencers
-  ahb_sequencer  ahb_seqr;
-  apb_sequencer  apb_seqr;
+  // AHB and APB use parameterized uvm_sequencer directly
+  uvm_sequencer #(ahb_seq_item) ahb_seqr;
+  uvm_sequencer #(apb_seq_item) apb_seqr;
+
+  // GPIO, SPI, and UART have their own sequencer classes
   gpio_sequencer gpio_seqr;
   spi_sequencer  spi_seqr;
   uart_sequencer uart_seqr;

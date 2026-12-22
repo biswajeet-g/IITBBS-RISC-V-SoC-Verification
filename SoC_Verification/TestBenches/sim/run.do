@@ -28,11 +28,15 @@ vlog -sv +incdir+$VIP_ROOT/SPI_VIP/testb_spi       $VIP_ROOT/SPI_VIP/testb_spi/s
 vlog -sv +incdir+$VIP_ROOT/UART_VIP/env +incdir+$VIP_ROOT/UART_VIP/tests \
     $VIP_ROOT/UART_VIP/env/uart_pkg.sv
 
-# 3. Compile SoC-level package & top testbench
-vlog -sv +incdir+../../SoC_level ../../SoC_level/soc_pkg.sv
+# 3. Compile SoC-level package and top testbench
+vlog -sv +incdir+../../SoC_level +incdir+$VIP_ROOT/UART_VIP/tests ../../SoC_level/soc_pkg.sv
 vlog -sv ../tb_soc_top.sv
 
 # 4. Run Simulation with waveform + coverage saved to Coverage/
 vsim -c -voptargs=+acc work.tb_soc_top \
+    -wlf soc_uvm.wlf \
+    -do "log -r /*; run -all; coverage save -onexit ../../Coverage/soc_cov.ucdb; quit -f"
+
+vsim -c -suppress 3009 -voptargs=+acc work.tb_soc_top \
     -wlf soc_uvm.wlf \
     -do "log -r /*; run -all; coverage save -onexit ../../Coverage/soc_cov.ucdb; quit -f"

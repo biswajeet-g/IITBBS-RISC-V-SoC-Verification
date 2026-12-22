@@ -1,0 +1,17 @@
+
+# QuestaSim / ModelSim simulation artifacts
+*.wlf
+*.ucdb
+*.vcd
+*.log
+transcript
+work/
+vsim.wlf
+
+# QuestaSim simulation artifacts
+*.wlf
+*.ucdb
+*.vcd
+*.log
+transcript
+work/

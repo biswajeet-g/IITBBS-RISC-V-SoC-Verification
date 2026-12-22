@@ -11,7 +11,7 @@ class soc_base_vseq extends uvm_sequence;
 
   virtual task body();
     ahb_base_seq  ahb_seq;
-    apb_base_seq  apb_seq;
+    apb_wr_rd_seq apb_seq;
     gpio_base_seq gpio_seq;
     spi_base_seq  spi_seq;
     uart_base_seq uart_seq;
@@ -23,7 +23,7 @@ class soc_base_vseq extends uvm_sequence;
     ahb_seq.start(p_sequencer.ahb_seqr);
 
     // 2. APB peripheral register configuration
-    apb_seq = apb_base_seq::type_id::create("apb_seq");
+    apb_seq = apb_wr_rd_seq::type_id::create("apb_seq");
     apb_seq.start(p_sequencer.apb_seqr);
 
     // 3. Exercise GPIO, SPI, and UART concurrently
