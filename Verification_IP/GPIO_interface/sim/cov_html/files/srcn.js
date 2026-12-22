@@ -1,0 +1,2 @@
+var g_data = ["","../testb_gpio/gpio_if.sv","../testb_gpio/gpio_pkg.sv","../testb_gpio/gpio_seq_item.sv","../testb_gpio/gpio_sequencer.sv","../testb_gpio/gpio_driver.sv","../testb_gpio/gpio_monitor.sv","../testb_gpio/gpio_agent.sv","../testb_gpio/gpio_coverage.sv","../testb_gpio/gpio_scoreboard.sv","../testb_gpio/gpio_env.sv","../testb_gpio/gpio_base_seq.sv","../testb_gpio/gpio_base_test.sv","../testb_gpio/gpio_uvm_top.sv","../rtl_gpio/gpio_apb.sv"];
+processSrcNamesData(g_data);

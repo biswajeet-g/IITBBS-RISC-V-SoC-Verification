@@ -1,0 +1,2 @@
+var g_data = {"11":["sdc_flash_boot","direct_boot","debug_uart_10","debug_uart_11"],"12":["all_zero","all_ones","lsb_high"],"13":["all_input","all_output"],"14":["low","high"],"17":["sdc_flash_boot","direct_boot","debug_uart_10","debug_uart_11"],"18":["all_zero","all_ones","lsb_high"],"19":["all_input","all_output"],"20":["low","high"]};
+processCoverpointsMapData(g_data);

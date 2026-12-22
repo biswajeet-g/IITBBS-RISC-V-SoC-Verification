@@ -1,0 +1,194 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2023.4_5 2025.06, Jun 12 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/GPIO_interface/sim
+T_opt
+!s11d gpio_pkg /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/GPIO_interface/sim/work 1 gpio_if 1 /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/GPIO_interface/sim/work 
+!s11d uvm_pkg /cad/mentor/questasim/questasim/uvm-1.1d 1 gpio_if 1 /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/GPIO_interface/sim/work 
+Z2 !s110 1797917557
+Vi82_EDEO1Ef`;@gCCYnQT2
+04 12 4 work gpio_uvm_top fast 0
+=1-000ae431a4f1-6b2a0b75-6fe75-20def1
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z3 tCvgOpt 0
+n@_opt
+OL;O;2023.4_5;77
+vgpio_apb
+Z4 2../rtl_gpio/gpio_apb.sv|../testb_gpio/gpio_if.sv|../testb_gpio/gpio_pkg.sv|../testb_gpio/gpio_uvm_top.sv
+Z5 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R2
+!i10b 1
+!s100 6kLn^AM5]Y_[T=OcPU`Dc1
+IiVd2W5I5TgXBagY6ll^_@3
+S1
+R1
+Z6 w1797916778
+8../rtl_gpio/gpio_apb.sv
+F../rtl_gpio/gpio_apb.sv
+!i122 0
+L0 3 151
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2023.4_5;77
+r1
+!s85 0
+31
+Z9 !s108 1797917557.000000
+Z10 !s107 ../testb_gpio/gpio_base_test.sv|../testb_gpio/gpio_base_seq.sv|../testb_gpio/gpio_env.sv|../testb_gpio/gpio_scoreboard.sv|../testb_gpio/gpio_coverage.sv|../testb_gpio/gpio_agent.sv|../testb_gpio/gpio_monitor.sv|../testb_gpio/gpio_driver.sv|../testb_gpio/gpio_sequencer.sv|../testb_gpio/gpio_seq_item.sv|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../testb_gpio/gpio_uvm_top.sv|../testb_gpio/gpio_pkg.sv|../testb_gpio/gpio_if.sv|../rtl_gpio/gpio_apb.sv|
+Z11 !s90 -sv|+cover=bcesft|+incdir+../testb_gpio|../rtl_gpio/gpio_apb.sv|../testb_gpio/gpio_if.sv|../testb_gpio/gpio_pkg.sv|../testb_gpio/gpio_uvm_top.sv|
+!i113 0
+Z12 !s102 +cover=bcesft
+Z13 o-sv +cover=bcesft -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z14 !s92 -sv +cover=bcesft +incdir+../testb_gpio -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+Ygpio_if
+R4
+R5
+R2
+!i10b 1
+!s100 g_D8`BnDX2R@66m0eM<_A2
+I3];R5A2B<>GN>F@I2UmV03
+S1
+R1
+w1797917148
+8../testb_gpio/gpio_if.sv
+F../testb_gpio/gpio_if.sv
+!i122 0
+L0 5 0
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+R3
+Xgpio_pkg
+R4
+!s115 gpio_if
+R5
+Z15 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+R2
+!i10b 1
+!s100 J1b9K?0>SP>`WGaM1Qi]F1
+I4P0WBAddh?254:c9fV^<N1
+S1
+R1
+w1797917054
+8../testb_gpio/gpio_pkg.sv
+F../testb_gpio/gpio_pkg.sv
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+F../testb_gpio/gpio_seq_item.sv
+F../testb_gpio/gpio_sequencer.sv
+F../testb_gpio/gpio_driver.sv
+F../testb_gpio/gpio_monitor.sv
+F../testb_gpio/gpio_agent.sv
+F../testb_gpio/gpio_coverage.sv
+F../testb_gpio/gpio_scoreboard.sv
+F../testb_gpio/gpio_env.sv
+F../testb_gpio/gpio_base_seq.sv
+F../testb_gpio/gpio_base_test.sv
+!i122 0
+L0 4 0
+V4P0WBAddh?254:c9fV^<N1
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+R3
+vgpio_uvm_top
+R4
+R5
+R15
+Z16 DXx4 work 8 gpio_pkg 0 22 4P0WBAddh?254:c9fV^<N1
+DXx4 work 20 gpio_uvm_top_sv_unit 0 22 niLVFLbBezfD_?U>]EkhO2
+R2
+R7
+r1
+!s85 0
+!i10b 1
+!s100 jISG3ZICgKf:>agXGZldP3
+IeD5CBl>`[1ohVaN]c?jcL2
+!s105 gpio_uvm_top_sv_unit
+S1
+R1
+R6
+Z17 8../testb_gpio/gpio_uvm_top.sv
+Z18 F../testb_gpio/gpio_uvm_top.sv
+!i122 0
+L0 6 46
+R8
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+R3
+Xgpio_uvm_top_sv_unit
+R4
+R5
+R15
+R16
+R2
+VniLVFLbBezfD_?U>]EkhO2
+r1
+!s85 0
+!i10b 1
+!s100 fHXMSoEPMF9Zz_?BDenEP2
+IniLVFLbBezfD_?U>]EkhO2
+!i103 1
+S1
+R1
+R6
+R17
+R18
+!i122 0
+L0 3 0
+R8
+31
+R9
+R10
+R11
+!i113 0
+R12
+R13
+R14
+R3

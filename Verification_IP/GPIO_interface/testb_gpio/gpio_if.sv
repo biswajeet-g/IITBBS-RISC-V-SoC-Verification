@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 `ifndef GPIO_IF_SV
 `define GPIO_IF_SV
 

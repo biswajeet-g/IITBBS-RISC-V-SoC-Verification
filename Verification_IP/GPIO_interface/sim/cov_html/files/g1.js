@@ -1,0 +1,2 @@
+var g_data = {"9":{"pr":"/gpio_pkg","ty":2,"dui":2,"dun":"work.gpio_pkg","cvgs":[{"h":["\\/gpio_pkg::gpio_coverage::gpio_cg ",2,1,16,10],"cov":[15,9,58.33],"opts":{"goal":"100","per_instance":"true"}},{"h":["/gpio_pkg/gpio_coverage/gpio_cg",1,1,10],"cov":[15,9,58.33],"opts":{"goal":"100","merge_instance":"auto(true)"}}]}};
+processCovergroupsData(g_data);

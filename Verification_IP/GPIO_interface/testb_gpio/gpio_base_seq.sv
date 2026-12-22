@@ -12,9 +12,7 @@ class gpio_base_seq extends uvm_sequence #(gpio_seq_item);
     gpio_seq_item req;
 
     // 1. Test all 4 neumann boot modes on gpio_i[31:30]
-    foreach (logic [1:0] mode[4]) begin
-      // Handled explicitly below for clean QuestaSim compatibility
-    end
+    
     for (int m = 0; m < 4; m++) begin
       req = gpio_seq_item::type_id::create("req");
       start_item(req);

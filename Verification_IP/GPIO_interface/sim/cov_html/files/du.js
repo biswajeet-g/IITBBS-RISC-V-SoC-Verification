@@ -1,0 +1,2 @@
+var g_data = {"data":[{"n":"work.gpio_apb","id":5,"zf":1,"tc":23.12,"s":56.36,"b":18.18,"fe":0.00,"t":17.96},{"n":"work.gpio_if","id":1,"zf":1,"tc":60.21,"s":100.00,"t":20.42},{"n":"work.gpio_pkg","id":2,"zf":1,"tc":27.45,"s":42.59,"b":6.09,"fc":2.77,"g":58.33},{"n":"work.gpio_uvm_top","id":4,"zf":1,"tc":87.50,"s":100.00,"t":75.00}]};
+processDuData(g_data);
