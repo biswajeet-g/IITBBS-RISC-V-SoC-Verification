@@ -1,0 +1,2 @@
+var g_data = {"8":{"st":"inst","pa":0,"n":"/ahb_pkg","l":"SystemVerilog","sn":2,"du":{"n":"work.ahb_pkg","s":2,"b":1},"bc":[{"n":"ahb_pkg","s":8,"z":1}],"loc":{"cp":93.05,"data":{"gb":[18,15],"cvpc":[6],"g":[1,86.11],"a":[1,1]}}},"2":{"st":"du","pa":0,"n":"work.ahb_pkg","l":"SystemVerilog","sn":2,"one_inst":8,"loc":{"cp":93.05,"data":{"gb":[18,15],"cvpc":[6],"g":[1,86.11],"a":[1,1]}}}};
+processSummaryData(g_data);

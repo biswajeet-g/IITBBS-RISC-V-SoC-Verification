@@ -1,0 +1,2 @@
+var g_data = ["","../testb_ahb/ahb_if.sv","../testb_ahb/ahb_pkg.sv","verilog_src/uvm-1.1d/src/base/uvm_registry.svh","verilog_src/uvm-1.1d/src/comps/uvm_subscriber.svh","../testb_ahb/ahb_coverage.sv","verilog_src/uvm-1.1d/src/comps/uvm_driver.svh","../testb_ahb/ahb_driver.sv","../testb_ahb/ahb_seq_item.sv","../testb_ahb/ahb_monitor.sv","../testb_ahb/ahb_scoreboard.sv","../testb_ahb/ahb_env.sv","../testb_ahb/ahb_base_seq.sv","../testb_ahb/ahb_base_test.sv","../testb_ahb/ahb_uvm_top.sv","../rtl_ahb/ahb_lite_slave.v"];
+processSrcNamesData(g_data);
