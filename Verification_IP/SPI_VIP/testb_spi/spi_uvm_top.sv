@@ -26,8 +26,7 @@ module spi_uvm_top;
   // Simple full-duplex loopback stub (swap later for slave/flash BFM)
   assign vif.miso = vif.mosi;
 
-  // DUT instantiation (match ports to your neumann / IITBBS SPI RTL)
-  /*
+  // DUT instantiation
   spi_top dut (
     .pclk    (pclk),
     .presetn (presetn),
@@ -45,7 +44,6 @@ module spi_uvm_top;
     .miso    (vif.miso),
     .irq     (vif.irq)
   );
-  */
 
   initial begin
     uvm_config_db#(virtual spi_if)::set(null, "*", "vif", vif);

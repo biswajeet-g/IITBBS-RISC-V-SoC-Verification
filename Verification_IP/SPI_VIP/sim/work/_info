@@ -1,0 +1,164 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+!s11f vlog 2023.4_5 2025.06, Jun 12 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 d/home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/SPI_VIP/sim
+T_opt
+!s11d spi_pkg /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/SPI_VIP/sim/work 1 spi_if 1 /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/SPI_VIP/sim/work 
+!s11d uvm_pkg /cad/mentor/questasim/questasim/uvm-1.1d 1 spi_if 1 /home/cdsllab/23BECF84_Wintern/IITBBS26_Winternship_23BECF84/Verification_IP/SPI_VIP/sim/work 
+!s110 1797919854
+V;ObhE=4@BlAFe?]l4K;aK3
+04 11 4 work spi_uvm_top fast 0
+=1-000ae431a4f1-6b2a146d-ea915-20eaa9
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z3 tCvgOpt 0
+n@_opt
+OL;O;2023.4_5;77
+Yspi_if
+Z4 2../rtl_spi/spi_top.v|../testb_spi/spi_if.sv|../testb_spi/spi_pkg.sv|../testb_spi/spi_uvm_top.sv
+Z5 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z6 !s110 1797919816
+!i10b 1
+!s100 1:Af@^OZCIZ9b]ElOf09m0
+I2HblHaL1LMFThXiI4M`HS2
+S1
+R2
+w1797918531
+8../testb_spi/spi_if.sv
+F../testb_spi/spi_if.sv
+!i122 1
+Z7 L0 3 0
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2023.4_5;77
+r1
+!s85 0
+31
+Z10 !s108 1797919816.000000
+Z11 !s107 ../testb_spi/spi_base_test.sv|../testb_spi/spi_base_seq.sv|../testb_spi/spi_env.sv|../testb_spi/spi_coverage.sv|../testb_spi/spi_scoreboard.sv|../testb_spi/spi_agent.sv|../testb_spi/spi_monitor.sv|../testb_spi/spi_driver.sv|../testb_spi/spi_sequencer.sv|../testb_spi/spi_seq_item.sv|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|../testb_spi/spi_uvm_top.sv|../testb_spi/spi_pkg.sv|../testb_spi/spi_if.sv|../rtl_spi/spi_top.v|
+Z12 !s90 -sv|+acc|+cover=bcesft|+incdir+../testb_spi|../rtl_spi/spi_top.v|../testb_spi/spi_if.sv|../testb_spi/spi_pkg.sv|../testb_spi/spi_uvm_top.sv|
+!i113 0
+Z13 !s102 +cover=bcesft
+Z14 o-sv +acc +cover=bcesft -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z15 !s92 -sv +acc +cover=bcesft +incdir+../testb_spi -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+Xspi_pkg
+R4
+!s115 spi_if
+R5
+Z16 DXx6 mtiUvm 7 uvm_pkg 0 22 8V[`8]Q0W57le7Z>zYaAj1
+R6
+!i10b 1
+!s100 7hFz0AZk<;<g0blM^Mc3V1
+InVfheT5NbK^?Z7bMOI^CZ1
+S1
+R2
+Z17 w1797919572
+8../testb_spi/spi_pkg.sv
+F../testb_spi/spi_pkg.sv
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+F/cad/mentor/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+F../testb_spi/spi_seq_item.sv
+F../testb_spi/spi_sequencer.sv
+F../testb_spi/spi_driver.sv
+F../testb_spi/spi_monitor.sv
+F../testb_spi/spi_agent.sv
+F../testb_spi/spi_scoreboard.sv
+F../testb_spi/spi_coverage.sv
+F../testb_spi/spi_env.sv
+F../testb_spi/spi_base_seq.sv
+F../testb_spi/spi_base_test.sv
+!i122 1
+R7
+VnVfheT5NbK^?Z7bMOI^CZ1
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+R3
+vspi_top
+R4
+R5
+R6
+!i10b 1
+!s100 l>X1aEzCnBXVDKZ8eCD151
+I5267k;]@=R1@cZ1]5Y23X2
+S1
+R2
+R17
+8../rtl_spi/spi_top.v
+F../rtl_spi/spi_top.v
+!i122 1
+L0 3 205
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+R3
+vspi_uvm_top
+R4
+R5
+R16
+DXx4 work 7 spi_pkg 0 22 nVfheT5NbK^?Z7bMOI^CZ1
+R6
+!i10b 1
+!s100 lVUo0IQoEabDVWQl>AlFR2
+I=hZC0:M5RLSC38UPf;aK]0
+S1
+R2
+w1797919795
+8../testb_spi/spi_uvm_top.sv
+F../testb_spi/spi_uvm_top.sv
+!i122 1
+L0 3 50
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+R3

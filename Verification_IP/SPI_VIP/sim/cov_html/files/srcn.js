@@ -1,0 +1,2 @@
+var g_data = ["","../testb_spi/spi_if.sv","../testb_spi/spi_pkg.sv","../testb_spi/spi_seq_item.sv","../testb_spi/spi_sequencer.sv","../testb_spi/spi_driver.sv","../testb_spi/spi_monitor.sv","../testb_spi/spi_agent.sv","../testb_spi/spi_scoreboard.sv","../testb_spi/spi_coverage.sv","../testb_spi/spi_env.sv","../testb_spi/spi_base_seq.sv","../testb_spi/spi_base_test.sv","../testb_spi/spi_uvm_top.sv","../rtl_spi/spi_top.v"];
+processSrcNamesData(g_data);

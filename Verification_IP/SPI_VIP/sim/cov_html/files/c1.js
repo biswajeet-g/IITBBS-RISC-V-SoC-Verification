@@ -1,0 +1,2 @@
+var g_data = {"9":{"cvpc":[{"h":["cp_pwrite",4,1,10],"cov":[2,2,100.00],"opts":{"goal":"100"}},{"h":["cp_mode",4,1,11],"cov":[4,1,25.00],"opts":{"goal":"100"}},{"h":["cp_clk_div",4,1,12],"cov":[3,0,0.00],"opts":{"goal":"100"}},{"h":["cp_tx_data",4,1,13],"cov":[4,4,100.00],"opts":{"goal":"100"}},{"h":["cp_cs_n",4,1,14],"cov":[2,2,100.00],"opts":{"goal":"100"}}],"cvg":["/spi_pkg/spi_coverage/spi_cg",1],"cvgdata":[15,9,0,0]}};
+processCoverpointsData(g_data);

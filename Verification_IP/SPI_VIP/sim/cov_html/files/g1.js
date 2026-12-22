@@ -1,0 +1,2 @@
+var g_data = {"8":{"pr":"/spi_pkg","ty":2,"dui":2,"dun":"work.spi_pkg","cvgs":[{"h":["/spi_pkg/spi_coverage/spi_cg",1,1,9],"cov":[15,9,65.00],"opts":{"goal":"100","merge_instance":"auto(true)"}}]}};
+processCovergroupsData(g_data);
