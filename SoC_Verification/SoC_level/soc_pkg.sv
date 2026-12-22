@@ -17,6 +17,7 @@ package soc_pkg;
   `include "uart_base_seq.sv"
 
   `include "soc_vseqr.sv"
+  `include "soc_scoreboard.sv"
   `include "soc_env.sv"
   `include "soc_base_vseq.sv"
   `include "soc_base_test.sv"

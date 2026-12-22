@@ -42,8 +42,8 @@ module tb_soc_top;
   // neumann_soc_top u_dut (
   //   .clk_i     (clk),
   //   .rst_ni    (rst_n),
-  //   .uart_tx_o (u_uart_if.rx),
-  //   .uart_rx_i (u_uart_if.tx),
+  //   .uart_tx_o (u_uart_if.uart_tx_o),
+  //   .uart_rx_i (u_uart_if.uart_rx_i),
   //   .gpio_io   (u_gpio_if.gpio_pins),
   //   .spi_sclk  (u_spi_if.sclk),
   //   .spi_mosi  (u_spi_if.mosi),

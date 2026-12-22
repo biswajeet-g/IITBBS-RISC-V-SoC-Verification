@@ -36,7 +36,3 @@ vlog -sv ../tb_soc_top.sv
 vsim -c -voptargs=+acc work.tb_soc_top \
     -wlf soc_uvm.wlf \
     -do "log -r /*; run -all; coverage save -onexit ../../Coverage/soc_cov.ucdb; quit -f"
-
-vsim -c -suppress 3009 -voptargs=+acc work.tb_soc_top \
-    -wlf soc_uvm.wlf \
-    -do "log -r /*; run -all; coverage save -onexit ../../Coverage/soc_cov.ucdb; quit -f"
