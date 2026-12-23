@@ -1,0 +1,409 @@
+QuestaSim-64 vcover 2023.4_5 Coverage Utility 2025.06 Jun 12 2025
+Start time: 11:51:38 on Dec 23,2026
+vcover report -details -cvg -below 100 merged_soc.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /uart_pkg
+=== Design Unit: work.uart_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    77.14%
+        Coverpoints/Crosses          5        na        na        na
+            Covergroup Bins         28        16        12    57.14%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /uart_pkg/uart_coverage/cg_uart                  77.14%        100          -    Uncovered            
+    covered/total bins:                                    16         28          -                      
+    missing/total bins:                                    12         28          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_data                                 42.85%        100          -    Uncovered            
+        covered/total bins:                                 3          7          -                      
+        missing/total bins:                                 4          7          -                      
+        % Hit:                                         42.85%        100          -                      
+        bin zero                                            0          1          -    ZERO                 
+        bin all_ones                                        0          1          -    ZERO                 
+        bin alt_aa                                          0          1          -    ZERO                 
+        bin alt_55                                          0          1          -    ZERO                 
+        bin low                                             8          1          -    Covered              
+        bin mid                                            17          1          -    Covered              
+        bin high                                            8          1          -    Covered              
+    Cross cx_dir_data                                  42.85%        100          -    Uncovered            
+        covered/total bins:                                 6         14          -                      
+        missing/total bins:                                 8         14          -                      
+        % Hit:                                         42.85%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <rx,high>                                   4          1          -    Covered              
+            bin <tx,high>                                   4          1          -    Covered              
+            bin <rx,mid>                                    7          1          -    Covered              
+            bin <tx,mid>                                   10          1          -    Covered              
+            bin <rx,low>                                    6          1          -    Covered              
+            bin <tx,low>                                    2          1          -    Covered              
+            bin <*,alt_55>                                  0          1          2    ZERO                 
+            bin <*,alt_aa>                                  0          1          2    ZERO                 
+            bin <*,all_ones>                                0          1          2    ZERO                 
+            bin <*,zero>                                    0          1          2    ZERO                 
+ Covergroup instance \/uart_pkg::uart_coverage::cg_uart  
+                                                       77.14%        100          -    Uncovered            
+    covered/total bins:                                    16         28          -                      
+    missing/total bins:                                    12         28          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_data                                 42.85%        100          -    Uncovered            
+        covered/total bins:                                 3          7          -                      
+        missing/total bins:                                 4          7          -                      
+        % Hit:                                         42.85%        100          -                      
+        bin zero                                            0          1          -    ZERO                 
+        bin all_ones                                        0          1          -    ZERO                 
+        bin alt_aa                                          0          1          -    ZERO                 
+        bin alt_55                                          0          1          -    ZERO                 
+        bin low                                             8          1          -    Covered              
+        bin mid                                            17          1          -    Covered              
+        bin high                                            8          1          -    Covered              
+    Cross cx_dir_data                                  42.85%        100          -    Uncovered            
+        covered/total bins:                                 6         14          -                      
+        missing/total bins:                                 8         14          -                      
+        % Hit:                                         42.85%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <rx,high>                                   4          1          -    Covered              
+            bin <tx,high>                                   4          1          -    Covered              
+            bin <rx,mid>                                    7          1          -    Covered              
+            bin <tx,mid>                                   10          1          -    Covered              
+            bin <rx,low>                                    6          1          -    Covered              
+            bin <tx,low>                                    2          1          -    Covered              
+            bin <*,alt_55>                                  0          1          2    ZERO                 
+            bin <*,alt_aa>                                  0          1          2    ZERO                 
+            bin <*,all_ones>                                0          1          2    ZERO                 
+            bin <*,zero>                                    0          1          2    ZERO                 
+
+=================================================================================
+=== Instance: /spi_pkg
+=== Design Unit: work.spi_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    65.00%
+        Coverpoints/Crosses          5        na        na        na
+            Covergroup Bins         15         9         6    60.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /spi_pkg/spi_coverage/spi_cg                     65.00%        100          -    Uncovered            
+    covered/total bins:                                     9         15          -                      
+    missing/total bins:                                     6         15          -                      
+    % Hit:                                             60.00%        100          -                      
+    Coverpoint cp_mode                                 25.00%        100          -    Uncovered            
+        covered/total bins:                                 1          4          -                      
+        missing/total bins:                                 3          4          -                      
+        % Hit:                                         25.00%        100          -                      
+        bin mode0                                          10          1          -    Covered              
+        bin mode1                                           0          1          -    ZERO                 
+        bin mode2                                           0          1          -    ZERO                 
+        bin mode3                                           0          1          -    ZERO                 
+    Coverpoint cp_clk_div                               0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          3          -                      
+        missing/total bins:                                 3          3          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin fast                                            0          1          -    ZERO                 
+        bin med                                             0          1          -    ZERO                 
+        bin slow                                            0          1          -    ZERO                 
+
+=================================================================================
+=== Instance: /gpio_pkg
+=== Design Unit: work.gpio_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    58.33%
+        Coverpoints/Crosses          5        na        na        na
+            Covergroup Bins         15         9         6    60.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /gpio_pkg/gpio_coverage/gpio_cg                  58.33%        100          -    Uncovered            
+    covered/total bins:                                     9         15          -                      
+    missing/total bins:                                     6         15          -                      
+    % Hit:                                             60.00%        100          -                      
+    Coverpoint cp_pin_in                               66.66%        100          -    Uncovered            
+        covered/total bins:                                 2          3          -                      
+        missing/total bins:                                 1          3          -                      
+        % Hit:                                         66.66%        100          -                      
+        bin all_zero                                        3          1          -    Covered              
+        bin all_ones                                        2          1          -    Covered              
+        bin lsb_high                                        0          1          -    ZERO                 
+        default bin others                                 52                     -    Occurred             
+    Coverpoint cp_pin_oe                               50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin all_input                                      28          1          -    Covered              
+        bin all_output                                      0          1          -    ZERO                 
+        default bin mixed                                  29                     -    Occurred             
+    Coverpoint cp_irq                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin low                                            28          1          -    Covered              
+        bin high                                            0          1          -    ZERO                 
+    Cross cross_oe_irq                                 25.00%        100          -    Uncovered            
+        covered/total bins:                                 1          4          -                      
+        missing/total bins:                                 3          4          -                      
+        % Hit:                                         25.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <all_input,low>                            28          1          -    Covered              
+            bin <all_output,*>                              0          1          2    ZERO                 
+            bin <*,high>                                    0          1          2    ZERO                 
+ Covergroup instance \/gpio_pkg::gpio_coverage::gpio_cg  
+                                                       58.33%        100          -    Uncovered            
+    covered/total bins:                                     9         15          -                      
+    missing/total bins:                                     6         15          -                      
+    % Hit:                                             60.00%        100          -                      
+    Coverpoint cp_pin_in                               66.66%        100          -    Uncovered            
+        covered/total bins:                                 2          3          -                      
+        missing/total bins:                                 1          3          -                      
+        % Hit:                                         66.66%        100          -                      
+        bin all_zero                                        3          1          -    Covered              
+        bin all_ones                                        2          1          -    Covered              
+        bin lsb_high                                        0          1          -    ZERO                 
+        default bin others                                 52                     -    Occurred             
+    Coverpoint cp_pin_oe                               50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin all_input                                      28          1          -    Covered              
+        bin all_output                                      0          1          -    ZERO                 
+        default bin mixed                                  29                     -    Occurred             
+    Coverpoint cp_irq                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin low                                            28          1          -    Covered              
+        bin high                                            0          1          -    ZERO                 
+    Cross cross_oe_irq                                 25.00%        100          -    Uncovered            
+        covered/total bins:                                 1          4          -                      
+        missing/total bins:                                 3          4          -                      
+        % Hit:                                         25.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <all_input,low>                            28          1          -    Covered              
+            bin <all_output,*>                              0          1          2    ZERO                 
+            bin <*,high>                                    0          1          2    ZERO                 
+
+=================================================================================
+=== Instance: /ahb_pkg
+=== Design Unit: work.ahb_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    86.11%
+        Coverpoints/Crosses          6        na        na        na
+            Covergroup Bins         18        15         3    83.33%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /ahb_pkg/ahb_coverage/ahb_cg                     86.11%        100          -    Uncovered            
+    covered/total bins:                                    15         18          -                      
+    missing/total bins:                                     3         18          -                      
+    % Hit:                                             83.33%        100          -                      
+    Coverpoint cp_burst                                50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin single                                         18          1          -    Covered              
+        bin incr                                            0          1          -    ZERO                 
+    Cross cx_rw_size                                   66.66%        100          -    Uncovered            
+        covered/total bins:                                 4          6          -                      
+        missing/total bins:                                 2          6          -                      
+        % Hit:                                         66.66%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <write,word_sz>                             4          1          -    Covered              
+            bin <read,word_sz>                             13          1          -    Covered              
+            bin <write,half_sz>                             2          1          -    Covered              
+            bin <write,byte_sz>                             8          1          -    Covered              
+            bin <read,half_sz>                              0          1          1    ZERO                 
+            bin <read,byte_sz>                              0          1          1    ZERO                 
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /uart_pkg/uart_coverage/cg_uart                  77.14%        100          -    Uncovered            
+    covered/total bins:                                    16         28          -                      
+    missing/total bins:                                    12         28          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_data                                 42.85%        100          -    Uncovered            
+        covered/total bins:                                 3          7          -                      
+        missing/total bins:                                 4          7          -                      
+        % Hit:                                         42.85%        100          -                      
+        bin zero                                            0          1          -    ZERO                 
+        bin all_ones                                        0          1          -    ZERO                 
+        bin alt_aa                                          0          1          -    ZERO                 
+        bin alt_55                                          0          1          -    ZERO                 
+        bin low                                             8          1          -    Covered              
+        bin mid                                            17          1          -    Covered              
+        bin high                                            8          1          -    Covered              
+    Cross cx_dir_data                                  42.85%        100          -    Uncovered            
+        covered/total bins:                                 6         14          -                      
+        missing/total bins:                                 8         14          -                      
+        % Hit:                                         42.85%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <rx,high>                                   4          1          -    Covered              
+            bin <tx,high>                                   4          1          -    Covered              
+            bin <rx,mid>                                    7          1          -    Covered              
+            bin <tx,mid>                                   10          1          -    Covered              
+            bin <rx,low>                                    6          1          -    Covered              
+            bin <tx,low>                                    2          1          -    Covered              
+            bin <*,alt_55>                                  0          1          2    ZERO                 
+            bin <*,alt_aa>                                  0          1          2    ZERO                 
+            bin <*,all_ones>                                0          1          2    ZERO                 
+            bin <*,zero>                                    0          1          2    ZERO                 
+ Covergroup instance \/uart_pkg::uart_coverage::cg_uart  
+                                                       77.14%        100          -    Uncovered            
+    covered/total bins:                                    16         28          -                      
+    missing/total bins:                                    12         28          -                      
+    % Hit:                                             57.14%        100          -                      
+    Coverpoint cp_data                                 42.85%        100          -    Uncovered            
+        covered/total bins:                                 3          7          -                      
+        missing/total bins:                                 4          7          -                      
+        % Hit:                                         42.85%        100          -                      
+        bin zero                                            0          1          -    ZERO                 
+        bin all_ones                                        0          1          -    ZERO                 
+        bin alt_aa                                          0          1          -    ZERO                 
+        bin alt_55                                          0          1          -    ZERO                 
+        bin low                                             8          1          -    Covered              
+        bin mid                                            17          1          -    Covered              
+        bin high                                            8          1          -    Covered              
+    Cross cx_dir_data                                  42.85%        100          -    Uncovered            
+        covered/total bins:                                 6         14          -                      
+        missing/total bins:                                 8         14          -                      
+        % Hit:                                         42.85%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <rx,high>                                   4          1          -    Covered              
+            bin <tx,high>                                   4          1          -    Covered              
+            bin <rx,mid>                                    7          1          -    Covered              
+            bin <tx,mid>                                   10          1          -    Covered              
+            bin <rx,low>                                    6          1          -    Covered              
+            bin <tx,low>                                    2          1          -    Covered              
+            bin <*,alt_55>                                  0          1          2    ZERO                 
+            bin <*,alt_aa>                                  0          1          2    ZERO                 
+            bin <*,all_ones>                                0          1          2    ZERO                 
+            bin <*,zero>                                    0          1          2    ZERO                 
+ TYPE /spi_pkg/spi_coverage/spi_cg                     65.00%        100          -    Uncovered            
+    covered/total bins:                                     9         15          -                      
+    missing/total bins:                                     6         15          -                      
+    % Hit:                                             60.00%        100          -                      
+    Coverpoint cp_mode                                 25.00%        100          -    Uncovered            
+        covered/total bins:                                 1          4          -                      
+        missing/total bins:                                 3          4          -                      
+        % Hit:                                         25.00%        100          -                      
+        bin mode0                                          10          1          -    Covered              
+        bin mode1                                           0          1          -    ZERO                 
+        bin mode2                                           0          1          -    ZERO                 
+        bin mode3                                           0          1          -    ZERO                 
+    Coverpoint cp_clk_div                               0.00%        100          -    ZERO                 
+        covered/total bins:                                 0          3          -                      
+        missing/total bins:                                 3          3          -                      
+        % Hit:                                          0.00%        100          -                      
+        bin fast                                            0          1          -    ZERO                 
+        bin med                                             0          1          -    ZERO                 
+        bin slow                                            0          1          -    ZERO                 
+ TYPE /gpio_pkg/gpio_coverage/gpio_cg                  58.33%        100          -    Uncovered            
+    covered/total bins:                                     9         15          -                      
+    missing/total bins:                                     6         15          -                      
+    % Hit:                                             60.00%        100          -                      
+    Coverpoint cp_pin_in                               66.66%        100          -    Uncovered            
+        covered/total bins:                                 2          3          -                      
+        missing/total bins:                                 1          3          -                      
+        % Hit:                                         66.66%        100          -                      
+        bin all_zero                                        3          1          -    Covered              
+        bin all_ones                                        2          1          -    Covered              
+        bin lsb_high                                        0          1          -    ZERO                 
+        default bin others                                 52                     -    Occurred             
+    Coverpoint cp_pin_oe                               50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin all_input                                      28          1          -    Covered              
+        bin all_output                                      0          1          -    ZERO                 
+        default bin mixed                                  29                     -    Occurred             
+    Coverpoint cp_irq                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin low                                            28          1          -    Covered              
+        bin high                                            0          1          -    ZERO                 
+    Cross cross_oe_irq                                 25.00%        100          -    Uncovered            
+        covered/total bins:                                 1          4          -                      
+        missing/total bins:                                 3          4          -                      
+        % Hit:                                         25.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <all_input,low>                            28          1          -    Covered              
+            bin <all_output,*>                              0          1          2    ZERO                 
+            bin <*,high>                                    0          1          2    ZERO                 
+ Covergroup instance \/gpio_pkg::gpio_coverage::gpio_cg  
+                                                       58.33%        100          -    Uncovered            
+    covered/total bins:                                     9         15          -                      
+    missing/total bins:                                     6         15          -                      
+    % Hit:                                             60.00%        100          -                      
+    Coverpoint cp_pin_in                               66.66%        100          -    Uncovered            
+        covered/total bins:                                 2          3          -                      
+        missing/total bins:                                 1          3          -                      
+        % Hit:                                         66.66%        100          -                      
+        bin all_zero                                        3          1          -    Covered              
+        bin all_ones                                        2          1          -    Covered              
+        bin lsb_high                                        0          1          -    ZERO                 
+        default bin others                                 52                     -    Occurred             
+    Coverpoint cp_pin_oe                               50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin all_input                                      28          1          -    Covered              
+        bin all_output                                      0          1          -    ZERO                 
+        default bin mixed                                  29                     -    Occurred             
+    Coverpoint cp_irq                                  50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin low                                            28          1          -    Covered              
+        bin high                                            0          1          -    ZERO                 
+    Cross cross_oe_irq                                 25.00%        100          -    Uncovered            
+        covered/total bins:                                 1          4          -                      
+        missing/total bins:                                 3          4          -                      
+        % Hit:                                         25.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <all_input,low>                            28          1          -    Covered              
+            bin <all_output,*>                              0          1          2    ZERO                 
+            bin <*,high>                                    0          1          2    ZERO                 
+ TYPE /ahb_pkg/ahb_coverage/ahb_cg                     86.11%        100          -    Uncovered            
+    covered/total bins:                                    15         18          -                      
+    missing/total bins:                                     3         18          -                      
+    % Hit:                                             83.33%        100          -                      
+    Coverpoint cp_burst                                50.00%        100          -    Uncovered            
+        covered/total bins:                                 1          2          -                      
+        missing/total bins:                                 1          2          -                      
+        % Hit:                                         50.00%        100          -                      
+        bin single                                         18          1          -    Covered              
+        bin incr                                            0          1          -    ZERO                 
+    Cross cx_rw_size                                   66.66%        100          -    Uncovered            
+        covered/total bins:                                 4          6          -                      
+        missing/total bins:                                 2          6          -                      
+        % Hit:                                         66.66%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <write,word_sz>                             4          1          -    Covered              
+            bin <read,word_sz>                             13          1          -    Covered              
+            bin <write,half_sz>                             2          1          -    Covered              
+            bin <write,byte_sz>                             8          1          -    Covered              
+            bin <read,half_sz>                              0          1          1    ZERO                 
+            bin <read,byte_sz>                              0          1          1    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 71.64%  COVERGROUP TYPES: 4
+
+Total Coverage By Instance (filtered view): 71.64%
+
+End time: 11:51:38 on Dec 23,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

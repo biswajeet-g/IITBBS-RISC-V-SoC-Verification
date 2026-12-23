@@ -6,4 +6,4 @@ vcover merge merged_soc.ucdb \
     ../../Verification_IP/SPI_VIP/sim/spi_cov.ucdb \
     ../../Verification_IP/UART_VIP/sim/uart_uvm.ucdb
 
-vcover report -html -htmldir merged_cov_html merged_soc.ucdb
+vcover report -html -output merged_cov_html merged_soc.ucdb

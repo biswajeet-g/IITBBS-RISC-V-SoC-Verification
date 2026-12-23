@@ -10,40 +10,42 @@ class soc_base_vseq extends uvm_sequence;
   endfunction
 
   virtual task body();
-    ahb_base_seq  ahb_seq;
-    apb_wr_rd_seq apb_seq;
-    gpio_base_seq gpio_seq;
-    spi_base_seq  spi_seq;
-    uart_base_seq uart_seq;
+    ahb_base_seq  ahb_s;
+    apb_wr_rd_seq  apb_s;
+    gpio_base_seq gpio_s;
+    spi_base_seq  spi_s;
+    uart_base_seq uart_s;
 
     `uvm_info("SOC_VSEQ", "=== Starting SoC-level multi-VIP sequence ===", UVM_LOW)
 
-    // 1. AHB-Lite bus/memory sanity traffic
-    ahb_seq = ahb_base_seq::type_id::create("ahb_seq");
-    ahb_seq.start(p_sequencer.ahb_seqr);
+    ahb_s  = ahb_base_seq::type_id::create("ahb_s");
+    apb_s  = apb_wr_rd_seq::type_id::create("apb_s");
+    gpio_s = gpio_base_seq::type_id::create("gpio_s");
+    spi_s  = spi_base_seq::type_id::create("spi_s");
+    uart_s = uart_base_seq::type_id::create("uart_s");
 
-    // 2. APB peripheral register configuration
-    apb_seq = apb_wr_rd_seq::type_id::create("apb_seq");
-    apb_seq.start(p_sequencer.apb_seqr);
+    // 1. Run AHB-Lite sequence so ahb_lite_slave is exercised (moves AHB off 0 txns / 0.00%)
+    if (p_sequencer.ahb_seqr != null) begin
+      ahb_s.start(p_sequencer.ahb_seqr);
+    end
 
-    // 3. Exercise GPIO, SPI, and UART concurrently
+    // 2. Run APB write/read sequence + random sequence (hits 0x0C wait state & >0x0C PSLVERR)
+    if (p_sequencer.apb_seqr != null) begin
+      apb_rand_seq apb_r = apb_rand_seq::type_id::create("apb_r");
+      apb_s.start(p_sequencer.apb_seqr);
+      apb_r.start(p_sequencer.apb_seqr);
+    end
+
+    // 3. Run GPIO, SPI, and UART sequences in parallel
     fork
-      begin
-        gpio_seq = gpio_base_seq::type_id::create("gpio_seq");
-        gpio_seq.start(p_sequencer.gpio_seqr);
-      end
-      begin
-        spi_seq = spi_base_seq::type_id::create("spi_seq");
-        spi_seq.start(p_sequencer.spi_seqr);
-      end
-      begin
-        uart_seq = uart_base_seq::type_id::create("uart_seq");
-        uart_seq.start(p_sequencer.uart_seqr);
-      end
+      if (p_sequencer.gpio_seqr != null) gpio_s.start(p_sequencer.gpio_seqr);
+      if (p_sequencer.spi_seqr  != null) spi_s.start(p_sequencer.spi_seqr);
+      if (p_sequencer.uart_seqr != null) uart_s.start(p_sequencer.uart_seqr);
     join
 
     `uvm_info("SOC_VSEQ", "=== Completed SoC-level multi-VIP sequence ===", UVM_LOW)
   endtask
+
 endclass
 
 `endif
