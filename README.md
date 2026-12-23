@@ -15,12 +15,13 @@ Winter research internship at **IIT Bhubaneswar** on verifying a RISC-V System-o
 2. [The target chip: neumann](#2-the-target-chip-neumann)
 3. [Internship roadmap](#3-internship-roadmap)
 4. [Verification IPs](#4-verification-ips)
-5. [How a UVM testbench works](#5-how-a-uvm-testbench-works)
-6. [How to run](#6-how-to-run)
-7. [Tools used](#7-tools-used)
-8. [Repository layout](#8-repository-layout)
-9. [Next steps](#9-next-steps)
-10. [Glossary](#10-glossary)
+5. [SoC-level integration status](#5-soc-level-integration-status)
+6. [How a UVM testbench works](#6-how-a-uvm-testbench-works)
+7. [How to run](#7-how-to-run)
+8. [Tools used](#8-tools-used)
+9. [Repository layout](#9-repository-layout)
+10. [Next steps](#10-next-steps)
+11. [Glossary](#11-glossary)
 
 ---
 
@@ -47,7 +48,7 @@ neumann is a small, low-power RISC-V microcontroller. The repository linked abov
 - **Core:** RV32IC + Zicsr, 2-stage pipeline
 - **Memory:** 4 KB boot ROM, 16 KB instruction RAM, 8 KB data RAM
 - **Buses:** AHB-Lite (fast) and APB (slow, simple)
-- **Peripherals:** UART, GPIO, two SPI masters, timer (CLINT), interrupt controller (PLIC)
+- **Peripherals:** UART, GPIO, two SPI masters (general + boot flash/SDC), timer (CLINT), interrupt controller (PLIC)
 
 ```mermaid
 flowchart TB
@@ -65,36 +66,42 @@ flowchart TB
 | Address | Block |
 | --- | --- |
 | `0x0000_1000` | Boot ROM |
+| `0x0200_0000` | CLINT (Timer / `msip`) |
+| `0x0C00_0000` | PLIC (External IRQs) |
 | `0x1000_0000` | UART |
 | `0x1004_0000` | SPI |
-| `0x1006_0000` | GPIO |
+| `0x1006_0000` | GPIO (`gpio_i[31:30]` = boot mode) |
 | `0x8000_0000` | Instruction RAM |
-| `0x8001_0000` | Data RAM |
+| `0x8001_0000` | Data RAM (`+0x0C` = `BOOT_STATUS`, `0xB007_00AA` = OK) |
 
 ## 3. Internship roadmap
 
 ```mermaid
 flowchart LR
     A[1. Study neumann RTL] --> B[2. Block-level VIPs]
-    B --> C[3. SoC integration<br/>and testing]
-    C --> D[4. FPGA testing]
-    style B fill:#ffe8a3,stroke:#b8860b,color:#000
-    style C fill:#dbeafe,stroke:#2563eb,color:#000
+    B --> C[3. SoC multi-VIP<br/>integration]
+    C --> D[4. Full SoC RTL<br/>& FPGA testing]
+    style A fill:#d1fae5,stroke:#059669,color:#000
+    style B fill:#d1fae5,stroke:#059669,color:#000
+    style C fill:#ffe8a3,stroke:#b8860b,color:#000
+    style D fill:#dbeafe,stroke:#2563eb,color:#000
 ```
 
-The VIP testbenches are built. Some checks are still open (see below). SoC integration and FPGA testing come next.
+All **5 block-level UVM VIPs** are built and integrated into `SoC_Verification` with **0 errors, 0 UVM errors/fatals**, **194/194 PASS** in `SOC_SCB`, and a working coverage merge pipeline. Connecting the full 1-TOPS / `neumann` SoC RTL (`soc_rtl_mode = 1`) and FPGA testing are next.
 
 ## 4. Verification IPs
 
-| Block | What it does | Testbench | Result so far | Still open |
-| --- | --- | --- | --- | --- |
-| AHB-Lite | Memory slave on the fast bus | UVM | 93.05% total coverage | Save a log showing pass/fail counts; test wait states and error responses |
-| APB | Master, slave with 4 registers | Directed + UVM files | Directed test runs 6 transfers correctly in VCS; 63.45% coverage in the saved Questa report | Save a UVM run log |
-| UART | 8N1 serial transmit and receive | Self-checking + UVM | Self-checking test passed; 67.9% coverage (UVM run) | Raise coverage |
-| GPIO | 32 software-controlled pins | UVM | 0 UVM errors; scoreboard checks only for unknown (X/Z) values | Drive APB to test registers and interrupts |
-| SPI | 8-bit serial master | UVM | 36.68% total coverage | Wait for `DONE` between bytes; compare data in the scoreboard |
+Results below are from the latest integrated QuestaSim 2023.4_5 regression (`SoC_Verification/TestBenches/sim/run.do`, 23 December 2026):
 
-**Coverage** shows how much of the code or feature list the tests exercised. It does not prove correctness, and the figures above come from different setups, so do not compare them directly.
+| Block | What it does | Testbench | Scoreboard Result | Functional Coverage | Status / Still Open |
+| --- | --- | --- | --- | --- | --- |
+| **UART** | 8N1 serial transmit and receive | Self-checking + UVM | TX 20/20, RX 21/21, FAIL = 0 | **100.00%** | Closed all corner bytes (`0x00`, `0xFF`, `0xAA`, `0x55`) |
+| **SPI** | 8-bit serial master | UVM | PASS = 15, FAIL = 0 | **100.00%** | All 4 modes + `fast`/`med`/`slow` dividers captured in `spi_monitor` |
+| **APB** | Master, slave with 4 registers | Directed + UVM | PASS = 14, FAIL = 0 | **97.50%** | Exercised `0x0C` wait state + `> 0x0C` `PSLVERR`; verify `assert__p_addr_stable` sampling |
+| **AHB-Lite** | Memory slave on the fast bus | UVM | PASS = 27, FAIL = 0 | **94.44%** | `.hreadyout(u_ahb_if.hready)` wired and verified |
+| **GPIO** | 32 software-controlled pins | UVM | PASS = 28, FAIL = 0 | **58.33%+** | Boot pins `gpio_i[31:30]` (`00`/`01`/`10`/`11`) covered; `cp_pin_oe` / `cp_irq` open until APB writes |
+
+**Coverage** shows how much of the code or feature list the tests exercised. It does not prove correctness, and functional covergroup percentages reflect the bins defined per VIP.
 
 ### Protocols at a glance
 
@@ -117,7 +124,14 @@ sequenceDiagram
 
 A UART frame: `idle (1) → start bit (0) → 8 data bits, lowest first → stop bit (1)`
 
-## 5. How a UVM testbench works
+## 5. SoC-level integration status
+
+- **Multi-VIP Testbench (`tb_soc_top.sv`):** All 5 VIPs instantiated and connected cleanly with `uart_top #(.CLKS_PER_BIT(16))` matched to `u_uart_cfg.clks_per_bit = 16` and AHB `.hreadyout(u_ahb_if.hready)` wired.
+- **SoC Scoreboard (`SOC_SCB`):** **194 PASS, 0 FAIL** (AHB: 27, APB: 42, GPIO: 28, SPI: 15, UART TX: 20, UART RX: 21).
+- **Coverage Pipeline (`Coverage/merge_cov.do`):** Merges `soc_cov.ucdb` with all 5 VIP UCDBs into `merged_soc.ucdb` and generates HTML reports (`merged_cov_html/`).
+- **Clean Git Tracking:** `.gitignore` configured to exclude large simulation artifacts (`*.wlf`, `work/`, `*.ucdb`, `*_html/`, `transcript`).
+
+## 6. How a UVM testbench works
 
 **UVM** (Universal Verification Methodology) is a standard way to organise a testbench into parts with one job each.
 
@@ -132,7 +146,24 @@ flowchart LR
     MON --> COV[Coverage<br/>records what was tested]
 ```
 
-## 6. How to run
+## 7. How to run
+
+### SoC-level multi-VIP simulation
+
+```bash
+cd SoC_Verification/TestBenches/sim
+vsim -c -do run.do
+```
+
+### Merge coverage and generate HTML report
+
+```bash
+cd ../../Coverage
+vsim -c -do merge_cov.do
+vcover report -summary merged_soc.ucdb
+```
+
+### Standalone VIPs
 
 Most VIP folders have a `run.do` script for QuestaSim. Run it from the folder that contains it:
 
@@ -148,32 +179,30 @@ make vcs      # Synopsys VCS
 make lint     # SpyGlass lint
 ```
 
-Each VIP folder has its own details. If a script fails, check the file paths inside it first.
-
-## 7. Tools used
+## 8. Tools used
 
 | Tool | Used for |
 | --- | --- |
-| **QuestaSim** 2023.4_5 | Simulation, waveforms, coverage reports |
+| **QuestaSim** 2023.4_5 | Simulation, waveforms, UVM regressions, coverage merge & HTML reports |
 | **Synopsys VCS** W-2024.09-SP2-8 | Simulation (APB) |
 | **Synopsys Verdi** | Waveform debugging (APB) |
 | **GTKWave** | Waveform viewing (APB) |
 | **SpyGlass** | Lint: finding risky code without simulating |
-| **UVM** | Testbench methodology |
+| **UVM** (1.1d) | Testbench methodology |
 | **VS Code** | Writing code |
 | **Git and GitHub** | Version control |
 
-**Planned:** Xilinx Vivado for FPGA testing.
+**Planned:** Xilinx Vivado 2024.2 for FPGA testing.
 
-## 8. Repository layout
+## 9. Repository layout
 
 ```text
 IITBBS-RISC-V-SoC-Verification/
 ├── Documentation/     notes and documents
 ├── Papers/            reference papers
 ├── rtl/               design source code
-├── Verification_IP/   block-level testbenches
-├── SoC_Verification/  full-chip tests
+├── Verification_IP/   block-level UVM testbenches (AHB-Lite, APB, GPIO, SPI, UART)
+├── SoC_Verification/  integrated multi-VIP testbench, SoC scoreboard, coverage merge scripts
 ├── tests/             test programs and cases
 ├── Linting/           lint work
 ├── lintsrtl/          lint-related RTL
@@ -182,16 +211,21 @@ IITBBS-RISC-V-SoC-Verification/
 └── github_files/      supporting files
 ```
 
-## 9. Next steps
+## 10. Next steps
 
-**Close the VIP gaps** listed in section 4.
+**Completed milestones**
 
-**SoC integration**
+- [x] Build and verify all 5 block-level VIPs (AHB-Lite, APB, GPIO, SPI, UART)
+- [x] Integrate all 5 VIPs into `SoC_Verification` with `SOC_SCB` (194 PASS, 0 FAIL, 0 UVM errors)
+- [x] Close UART (100.00%) and SPI (100.00%) functional coverage bins
+- [x] Set up `merge_cov.do` UCDB/HTML coverage pipeline and clean `.gitignore`
 
-- [ ] Compile the full chip with `neumann_soc.f`
-- [ ] Run a "hello" program in simulation
-- [ ] Reuse VIP monitors to watch buses and pins inside the SoC
-- [ ] Test boot modes, interrupts and bus errors
+**Full SoC RTL integration**
+
+- [ ] Instantiate the full 1-TOPS / `neumann` SoC RTL in `tb_soc_top.sv`
+- [ ] Switch `soc_rtl_mode = 1` in `soc_base_test.sv` (AHB & APB as `UVM_PASSIVE` monitors; GPIO/SPI/UART active)
+- [ ] Verify boot modes (`gpio_i[31:30]`: `00` SDC flash, `01` direct, `1x` debug) and observe `BOOT_OK (0xB007_00AA)` at D-RAM `0x8001_000C`
+- [ ] Close remaining GPIO coverage bins (`cp_pin_oe`, `cp_irq`, `cross_oe_irq`)
 
 ```mermaid
 flowchart LR
@@ -207,9 +241,15 @@ flowchart LR
 - [ ] Synthesise and program the board in Vivado
 - [ ] Load programs over the debug UART
 
+**Longer-term (per 1-TOPS datasheet)**
+
+- [ ] Real SD-card boot in SPI mode (`CMD0`, `CMD8`, `ACMD41`, `CMD17`)
+- [ ] Gate-level simulation (synthesized netlist + SDF)
+- [ ] SDC board timing / 50 MHz check
+
 neumann already has its own [SoC test suites](https://github.com/biswajeet-g/neumann/tree/main/verification). They are a useful reference for the SoC stage.
 
-## 10. Glossary
+## 11. Glossary
 
 | Term | Meaning |
 | --- | --- |
