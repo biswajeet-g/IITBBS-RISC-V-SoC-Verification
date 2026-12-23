@@ -6,7 +6,7 @@ Winter research internship at **IIT Bhubaneswar** on verifying a RISC-V System-o
 | --- | --- |
 | **Instructor** | Dr. Srinivas Boppu, Associate Professor, IIT Bhubaneswar |
 | **Timeline** | 7 December 2026 to 2 January 2027 |
-| **Intern** | [Biswajeet Ganthia](https://github.com/biswajeet-g) |
+| **Intern** | [Biswajeet Ganthia](https://github.com/biswajeet-g), 4th Year, Silicon University |
 | **Target design** | [neumann RISC-V SoC](https://github.com/biswajeet-g/neumann) |
 
 ## Contents
