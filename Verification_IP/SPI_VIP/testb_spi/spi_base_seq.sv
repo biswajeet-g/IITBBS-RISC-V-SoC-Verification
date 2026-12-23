@@ -17,25 +17,30 @@ class spi_base_seq extends uvm_sequence #(spi_seq_item);
   task body();
     spi_seq_item req;
     bit [7:0] test_bytes[4] = '{8'h00, 8'h55, 8'hAA, 8'hFF};
+    bit [7:0] div_vals[3]   = '{8'h02, 8'h10, 8'h40}; // fast, med, slow
 
-    // 1. Configure SPI control register (enable, mode 0)
-    req = spi_seq_item::type_id::create("cfg_ctrl");
-    start_item(req);
-    req.pwrite  = 1'b1;
-    req.paddr   = ADDR_CTRL;
-    req.pwdata  = 32'h0000_0001;
-    req.cpol    = 1'b0;
-    req.cpha    = 1'b0;
-    finish_item(req);
+    // 1. Sweep all 4 SPI modes (CPOL, CPHA) via CTRL register
+    for (int m = 0; m < 4; m++) begin
+      req = spi_seq_item::type_id::create($sformatf("cfg_ctrl_m%0d", m));
+      start_item(req);
+      req.pwrite = 1'b1;
+      req.paddr  = ADDR_CTRL;
+      req.cpol   = m[1];
+      req.cpha   = m[0];
+      req.pwdata = {29'h0, m[1], m[0], 1'b1}; // {cpol, cpha, enable}
+      finish_item(req);
+    end
 
-    // 2. Configure clock divider
-    req = spi_seq_item::type_id::create("cfg_div");
-    start_item(req);
-    req.pwrite  = 1'b1;
-    req.paddr   = ADDR_DIV;
-    req.pwdata  = 32'h0000_0004;
-    req.clk_div = 8'h04;
-    finish_item(req);
+    // 2. Sweep fast / medium / slow clock dividers via DIV register
+    foreach (div_vals[d]) begin
+      req = spi_seq_item::type_id::create($sformatf("cfg_div_%0d", d));
+      start_item(req);
+      req.pwrite  = 1'b1;
+      req.paddr   = ADDR_DIV;
+      req.pwdata  = {24'h0, div_vals[d]};
+      req.clk_div = div_vals[d];
+      finish_item(req);
+    end
 
     // 3. Write & read back test bytes
     foreach (test_bytes[i]) begin

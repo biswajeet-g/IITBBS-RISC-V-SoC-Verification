@@ -1,17 +1,25 @@
-
-# QuestaSim / ModelSim simulation artifacts
+# Simulation & Waveform artifacts (large binaries)
 *.wlf
-*.ucdb
 *.vcd
-*.log
-transcript
+*.fsdb
+*.ghw
+
+# QuestaSim / ModelSim compiled libraries & temp files
 work/
 vsim.wlf
-
-# QuestaSim simulation artifacts
-*.wlf
-*.ucdb
-*.vcd
-*.log
 transcript
-work/
+wlft*
+*.vstf
+modelsim.ini
+
+# Coverage databases & generated HTML reports
+*.ucdb
+*_html/
+cov_html/
+merged_cov_html/
+cvg_misses.txt
+
+# OS / Editor clutter
+.DS_Store
+*.swp
+*.bak

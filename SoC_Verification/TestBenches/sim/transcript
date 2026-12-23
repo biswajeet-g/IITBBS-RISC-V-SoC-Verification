@@ -1,7 +1,7 @@
 # do run.do
 # ../../../Verification_IP
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:38 on Dec 23,2026
+# Start time: 12:49:12 on Dec 23,2026
 # vlog -sv "+incdir+../../../Verification_IP/APB_VIP/testb_apb" "+incdir+../../../Verification_IP/AHB_Lite_VIP/testb_ahb" "+incdir+../../../Verification_IP/GPIO_interface/testb_gpio" "+incdir+../../../Verification_IP/SPI_VIP/testb_spi" "+incdir+../../../Verification_IP/UART_VIP/env" ../../../Verification_IP/APB_VIP/testb_apb/apb_if.sv ../../../Verification_IP/AHB_Lite_VIP/testb_ahb/ahb_if.sv ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_if.sv ../../../Verification_IP/SPI_VIP/testb_spi/spi_if.sv ../../../Verification_IP/UART_VIP/env/uart_if.sv 
 # -- Compiling interface apb_if
 # -- Compiling interface ahb_if
@@ -11,10 +11,10 @@
 # 
 # Top level modules:
 # 	--none--
-# End time: 11:57:38 on Dec 23,2026, Elapsed time: 0:00:00
+# End time: 12:49:12 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:38 on Dec 23,2026
+# Start time: 12:49:12 on Dec 23,2026
 # vlog -sv "+incdir+../../../Verification_IP/APB_VIP/testb_apb" ../../../Verification_IP/APB_VIP/testb_apb/apb_pkg.sv 
 # -- Compiling package apb_pkg
 # -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
@@ -22,10 +22,10 @@
 # 
 # Top level modules:
 # 	--none--
-# End time: 11:57:38 on Dec 23,2026, Elapsed time: 0:00:00
+# End time: 12:49:12 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:38 on Dec 23,2026
+# Start time: 12:49:12 on Dec 23,2026
 # vlog -sv "+incdir+../../../Verification_IP/AHB_Lite_VIP/testb_ahb" ../../../Verification_IP/AHB_Lite_VIP/testb_ahb/ahb_pkg.sv 
 # -- Compiling package ahb_pkg
 # -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
@@ -33,10 +33,10 @@
 # 
 # Top level modules:
 # 	--none--
-# End time: 11:57:39 on Dec 23,2026, Elapsed time: 0:00:01
+# End time: 12:49:12 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:39 on Dec 23,2026
+# Start time: 12:49:12 on Dec 23,2026
 # vlog -sv "+incdir+../../../Verification_IP/GPIO_interface/testb_gpio" ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_pkg.sv 
 # -- Compiling package gpio_pkg
 # -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
@@ -44,10 +44,10 @@
 # 
 # Top level modules:
 # 	--none--
-# End time: 11:57:39 on Dec 23,2026, Elapsed time: 0:00:00
+# End time: 12:49:13 on Dec 23,2026, Elapsed time: 0:00:01
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:39 on Dec 23,2026
+# Start time: 12:49:13 on Dec 23,2026
 # vlog -sv "+incdir+../../../Verification_IP/SPI_VIP/testb_spi" ../../../Verification_IP/SPI_VIP/testb_spi/spi_pkg.sv 
 # -- Compiling package spi_pkg
 # -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
@@ -55,10 +55,10 @@
 # 
 # Top level modules:
 # 	--none--
-# End time: 11:57:39 on Dec 23,2026, Elapsed time: 0:00:00
+# End time: 12:49:13 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:39 on Dec 23,2026
+# Start time: 12:49:13 on Dec 23,2026
 # vlog -sv "+incdir+../../../Verification_IP/UART_VIP/env" "+incdir+../../../Verification_IP/UART_VIP/tests" ../../../Verification_IP/UART_VIP/env/uart_pkg.sv 
 # -- Compiling package uart_pkg
 # -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
@@ -66,10 +66,10 @@
 # 
 # Top level modules:
 # 	--none--
-# End time: 11:57:39 on Dec 23,2026, Elapsed time: 0:00:00
+# End time: 12:49:13 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:39 on Dec 23,2026
+# Start time: 12:49:13 on Dec 23,2026
 # vlog -sv "+cover=bcesft" ../../../Verification_IP/AHB_Lite_VIP/rtl_ahb/ahb_lite_slave.v ../../../Verification_IP/APB_VIP/rtl_apb/apb_slave.v ../../../Verification_IP/GPIO_interface/rtl_gpio/gpio_apb.v ../../../Verification_IP/SPI_VIP/rtl_spi/spi_top.v ../../../Verification_IP/UART_VIP/rtl/uart_rx.v ../../../Verification_IP/UART_VIP/rtl/uart_tx.v ../../../Verification_IP/UART_VIP/rtl/uart_top.v 
 # -- Compiling module ahb_lite_slave
 # -- Compiling module apb_slave
@@ -85,10 +85,10 @@
 # 	gpio_apb
 # 	spi_top
 # 	uart_top
-# End time: 11:57:39 on Dec 23,2026, Elapsed time: 0:00:00
+# End time: 12:49:13 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:39 on Dec 23,2026
+# Start time: 12:49:13 on Dec 23,2026
 # vlog -sv "+incdir+../../SoC_level" "+incdir+../../../Verification_IP/UART_VIP/tests" ../../SoC_level/soc_pkg.sv 
 # -- Compiling package soc_pkg
 # -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
@@ -101,10 +101,10 @@
 # 
 # Top level modules:
 # 	--none--
-# End time: 11:57:39 on Dec 23,2026, Elapsed time: 0:00:00
+# End time: 12:49:13 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # QuestaSim-64 vlog 2023.4_5 Compiler 2025.06 Jun 12 2025
-# Start time: 11:57:39 on Dec 23,2026
+# Start time: 12:49:13 on Dec 23,2026
 # vlog -sv ../tb_soc_top.sv 
 # -- Compiling module tb_soc_top
 # -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
@@ -118,10 +118,10 @@
 # 
 # Top level modules:
 # 	tb_soc_top
-# End time: 11:57:40 on Dec 23,2026, Elapsed time: 0:00:01
+# End time: 12:49:13 on Dec 23,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vsim -c -coverage -voptargs="+acc" work.tb_soc_top -wlf soc_uvm.wlf -do "log -r /*; run -all; coverage save -onexit ../../Coverage/soc_cov.ucdb; quit -f" 
-# Start time: 11:57:40 on Dec 23,2026
+# Start time: 12:49:14 on Dec 23,2026
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility.
 # ** Note: (vopt-143) Recognized 1 FSM in module "uart_rx(fast)".
@@ -249,39 +249,49 @@
 # UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2255000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000000 wdata=0x00000001 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
 # UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2255000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #1: pwrite=1 addr=0x00000000 wdata=0x00000001 rdata=0x00000000 mode={0,0} tx=0x01 rx=0x00
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2255000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x40000000 (mask=0xc0000000) for 3 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2285000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000004 wdata=0x00000004 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2285000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #2: pwrite=1 addr=0x00000004 wdata=0x00000004 rdata=0x00000000 mode={0,0} tx=0x04 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2285000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000000 wdata=0x00000003 rdata=0x00000000 mode={0,1} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2285000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #2: pwrite=1 addr=0x00000000 wdata=0x00000003 rdata=0x00000000 mode={0,1} tx=0x03 rx=0x00
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2285000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x80000000 (mask=0xc0000000) for 3 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2315000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2315000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #3: pwrite=1 addr=0x00000008 wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2315000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000000 wdata=0x00000005 rdata=0x00000000 mode={1,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2315000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #3: pwrite=1 addr=0x00000000 wdata=0x00000005 rdata=0x00000000 mode={1,0} tx=0x05 rx=0x00
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2315000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xc0000000 (mask=0xc0000000) for 3 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2345000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2345000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #4: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2345000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000000 wdata=0x00000007 rdata=0x00000000 mode={1,1} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2345000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #4: pwrite=1 addr=0x00000000 wdata=0x00000007 rdata=0x00000000 mode={1,1} tx=0x07 rx=0x00
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2345000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000000 (mask=0xffffffff) for 2 cycles
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2365000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffffff (mask=0xffffffff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2375000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x00000055 rdata=0x00000000 mode={0,0} tx=0x55 rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2375000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #5: pwrite=1 addr=0x00000008 wdata=0x00000055 rdata=0x00000000 mode={0,0} tx=0x55 rx=0x00
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2385000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff01 (mask=0x000000ff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2405000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2405000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #6: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2405000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff02 (mask=0x000000ff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2425000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff04 (mask=0x000000ff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2435000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x000000aa rdata=0x00000000 mode={0,0} tx=0xaa rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2435000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #7: pwrite=1 addr=0x00000008 wdata=0x000000aa rdata=0x00000000 mode={0,0} tx=0xaa rx=0x00
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2445000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff08 (mask=0x000000ff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2465000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2465000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #8: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2465000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff10 (mask=0x000000ff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2485000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff20 (mask=0x000000ff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2495000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x000000ff rdata=0x00000000 mode={0,0} tx=0xff rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2495000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #9: pwrite=1 addr=0x00000008 wdata=0x000000ff rdata=0x00000000 mode={0,0} tx=0xff rx=0x00
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2505000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff40 (mask=0x000000ff) for 2 cycles
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2525000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2525000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #10: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2525000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xffffff80 (mask=0x000000ff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2375000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000004 wdata=0x00000002 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2375000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #5: pwrite=1 addr=0x00000004 wdata=0x00000002 rdata=0x00000000 mode={1,1} tx=0x02 rx=0x00
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2385000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000001 (mask=0xffffffff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2405000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000004 wdata=0x00000010 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2405000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #6: pwrite=1 addr=0x00000004 wdata=0x00000010 rdata=0x00000000 mode={1,1} tx=0x10 rx=0x00
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2405000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000002 (mask=0xffffffff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2425000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000004 (mask=0xffffffff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2435000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000004 wdata=0x00000040 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2435000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #7: pwrite=1 addr=0x00000004 wdata=0x00000040 rdata=0x00000000 mode={1,1} tx=0x40 rx=0x00
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2445000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000008 (mask=0xffffffff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2465000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2465000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #8: pwrite=1 addr=0x00000008 wdata=0x00000000 rdata=0x00000000 mode={1,1} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2465000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000010 (mask=0xffffffff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2485000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000020 (mask=0xffffffff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2495000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2495000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #9: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={1,1} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2505000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000040 (mask=0xffffffff) for 2 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2525000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x00000055 rdata=0x00000000 mode={0,0} tx=0x55 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2525000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #10: pwrite=1 addr=0x00000008 wdata=0x00000055 rdata=0x00000000 mode={1,1} tx=0x55 rx=0x00
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2525000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x00000080 (mask=0xffffffff) for 2 cycles
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2545000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xaa04b79a (mask=0xffffffff) for 4 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2555000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2555000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #11: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={1,1} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2585000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x000000aa rdata=0x00000000 mode={0,0} tx=0xaa rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2585000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #12: pwrite=1 addr=0x00000008 wdata=0x000000aa rdata=0x00000000 mode={1,1} tx=0xaa rx=0x00
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2585000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x4d3b5202 (mask=0xffffffff) for 6 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2615000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2615000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #13: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={1,1} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2645000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=1 addr=0x00000008 wdata=0x000000ff rdata=0x00000000 mode={0,0} tx=0xff rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2645000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #14: pwrite=1 addr=0x00000008 wdata=0x000000ff rdata=0x00000000 mode={1,1} tx=0xff rx=0x00
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2645000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x82a7ebb1 (mask=0xffffffff) for 7 cycles
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_driver.sv(67) @ 2675000: uvm_test_top.m_env.m_spi_env.agt.drv [SPI_DRV] pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={0,0} tx=0x00 rx=0x00
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(25) @ 2675000: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] PASS #15: pwrite=0 addr=0x0000000c wdata=0x00000000 rdata=0x00000000 mode={1,1} tx=0x00 rx=0x00
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2715000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xddaafa75 (mask=0xffffffff) for 8 cycles
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2795000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xba75e427 (mask=0xffffffff) for 9 cycles
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 2885000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x60d4b088 (mask=0xffffffff) for 5 cycles
@@ -294,37 +304,37 @@
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 3245000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x06182ab5 (mask=0xffffffff) for 3 cycles
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 3275000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0x43fd732d (mask=0xffffffff) for 6 cycles
 # UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_driver.sv(42) @ 3335000: uvm_test_top.m_env.m_gpio_env.agt.drv [GPIO_DRV] Driving gpio_i=0xa3d6fc5e (mask=0xffffffff) for 6 cycles
-# UVM_INFO ../../SoC_level/soc_base_vseq.sv(46) @ 58225000: uvm_test_top.m_env.m_vseqr@@vseq [SOC_VSEQ] === Completed SoC-level multi-VIP sequence ===
-# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 58225100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
-# UVM_INFO ../../../Verification_IP/AHB_Lite_VIP/testb_ahb/ahb_coverage.sv(43) @ 58225100: uvm_test_top.m_env.m_ahb_env.cov [COV] AHB-Lite Functional Coverage: 94.44%
-# UVM_INFO ../../../Verification_IP/AHB_Lite_VIP/testb_ahb/ahb_scoreboard.sv(49) @ 58225100: uvm_test_top.m_env.m_ahb_env.scb [SCB_SUMMARY] AHB-Lite Scoreboard Results: PASS=27 FAIL=0
-# UVM_INFO ../../../Verification_IP/APB_VIP/testb_apb/apb_scoreboard.sv(52) @ 58225100: uvm_test_top.m_env.m_apb_env.scb [COV] Functional coverage = 97.5%
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_coverage.sv(56) @ 58225100: uvm_test_top.m_env.m_gpio_env.cov [GPIO_COV] Functional Coverage = 58.33%
-# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_scoreboard.sv(34) @ 58225100: uvm_test_top.m_env.m_gpio_env.scb [GPIO_SCB] === SCOREBOARD SUMMARY: PASS=28, FAIL=0 ===
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(133) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB] ============================================
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(134) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   AHB  txns observed         : 27
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(135) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   APB  txns observed         : 42
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(136) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   GPIO txns observed         : 28
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(137) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   SPI  txns observed         : 10
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(138) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART TX_IN  txns observed  : 16
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(139) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART TX_OUT txns observed  : 16
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(140) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART RX_IN  txns observed  : 17
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(141) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART RX_OUT txns observed  : 17
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(142) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   BOOT_OK (0xB007_00AA) seen : 0
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(143) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB]   SUMMARY: PASS=173  FAIL=0
-# UVM_INFO ../../SoC_level/soc_scoreboard.sv(144) @ 58225100: uvm_test_top.m_env.m_scb [SOC_SCB] ============================================
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_coverage.sv(50) @ 58225100: uvm_test_top.m_env.m_spi_env.cov [SPI_COV] Functional Coverage = 65.00%
-# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(31) @ 58225100: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] === SPI SCOREBOARD SUMMARY: PASS=10, FAIL=0 ===
-# UVM_INFO ../../../Verification_IP/UART_VIP/env/uart_coverage.sv(50) @ 58225100: uvm_test_top.m_env.m_uart_env.cov [COV_SUMMARY] Functional coverage: 81.43%
-# UVM_INFO ../../../Verification_IP/UART_VIP/env/uart_scoreboard.sv(76) @ 58225100: uvm_test_top.m_env.m_uart_env.sb [SB_SUMMARY] 
-#   TX Pass: 16  Fail: 0
-#   RX Pass: 17  Fail: 0
+# UVM_INFO ../../SoC_level/soc_base_vseq.sv(46) @ 71785000: uvm_test_top.m_env.m_vseqr@@vseq [SOC_VSEQ] === Completed SoC-level multi-VIP sequence ===
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 71785100: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../../../Verification_IP/AHB_Lite_VIP/testb_ahb/ahb_coverage.sv(43) @ 71785100: uvm_test_top.m_env.m_ahb_env.cov [COV] AHB-Lite Functional Coverage: 94.44%
+# UVM_INFO ../../../Verification_IP/AHB_Lite_VIP/testb_ahb/ahb_scoreboard.sv(49) @ 71785100: uvm_test_top.m_env.m_ahb_env.scb [SCB_SUMMARY] AHB-Lite Scoreboard Results: PASS=27 FAIL=0
+# UVM_INFO ../../../Verification_IP/APB_VIP/testb_apb/apb_scoreboard.sv(52) @ 71785100: uvm_test_top.m_env.m_apb_env.scb [COV] Functional coverage = 97.5%
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_coverage.sv(56) @ 71785100: uvm_test_top.m_env.m_gpio_env.cov [GPIO_COV] Functional Coverage = 65.00%
+# UVM_INFO ../../../Verification_IP/GPIO_interface/testb_gpio/gpio_scoreboard.sv(34) @ 71785100: uvm_test_top.m_env.m_gpio_env.scb [GPIO_SCB] === SCOREBOARD SUMMARY: PASS=28, FAIL=0 ===
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(133) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB] ============================================
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(134) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   AHB  txns observed         : 27
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(135) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   APB  txns observed         : 42
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(136) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   GPIO txns observed         : 28
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(137) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   SPI  txns observed         : 15
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(138) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART TX_IN  txns observed  : 20
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(139) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART TX_OUT txns observed  : 20
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(140) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART RX_IN  txns observed  : 21
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(141) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   UART RX_OUT txns observed  : 21
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(142) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   BOOT_OK (0xB007_00AA) seen : 0
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(143) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB]   SUMMARY: PASS=194  FAIL=0
+# UVM_INFO ../../SoC_level/soc_scoreboard.sv(144) @ 71785100: uvm_test_top.m_env.m_scb [SOC_SCB] ============================================
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_coverage.sv(50) @ 71785100: uvm_test_top.m_env.m_spi_env.cov [SPI_COV] Functional Coverage = 100.00%
+# UVM_INFO ../../../Verification_IP/SPI_VIP/testb_spi/spi_scoreboard.sv(31) @ 71785100: uvm_test_top.m_env.m_spi_env.scb [SPI_SCB] === SPI SCOREBOARD SUMMARY: PASS=15, FAIL=0 ===
+# UVM_INFO ../../../Verification_IP/UART_VIP/env/uart_coverage.sv(50) @ 71785100: uvm_test_top.m_env.m_uart_env.cov [COV_SUMMARY] Functional coverage: 100.00%
+# UVM_INFO ../../../Verification_IP/UART_VIP/env/uart_scoreboard.sv(76) @ 71785100: uvm_test_top.m_env.m_uart_env.sb [SB_SUMMARY] 
+#   TX Pass: 20  Fail: 0
+#   RX Pass: 21  Fail: 0
 #   Pending TX: 0  Pending RX: 0
 # 
 # --- UVM Report Summary ---
 # 
 # ** Report counts by severity
-# UVM_INFO :  126
+# UVM_INFO :  136
 # UVM_WARNING :    0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
@@ -344,10 +354,10 @@
 # [SOC_SCB]    12
 # [SOC_VSEQ]     2
 # [SPI_COV]     1
-# [SPI_DRV]    10
-# [SPI_SCB]    11
+# [SPI_DRV]    15
+# [SPI_SCB]    16
 # [TEST_DONE]     1
 # ** Note: $finish    : /cad/mentor/questasim/questasim/linux_x86_64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
-#    Time: 58225100 ps  Iteration: 54  Instance: /tb_soc_top
-# End time: 11:57:44 on Dec 23,2026, Elapsed time: 0:00:04
+#    Time: 71785100 ps  Iteration: 54  Instance: /tb_soc_top
+# End time: 12:49:17 on Dec 23,2026, Elapsed time: 0:00:03
 # Errors: 0, Warnings: 1

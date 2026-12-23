@@ -34,12 +34,12 @@ class gpio_base_seq extends uvm_sequence #(gpio_seq_item);
     req.pin_in = 32'hFFFF_FFFF; req.drive_mask = 32'hFFFF_FFFF; req.hold_cycles = 2;
     finish_item(req);
 
-    // 3. Walking-1s on bits [7:0]
+    // 3. Walking-1s on bits [7:0] (full mask so upper bits are 0 -> hits lsb_high)
     for (int i = 0; i < 8; i++) begin
       req = gpio_seq_item::type_id::create("req");
       start_item(req);
       req.pin_in      = (32'h1 << i);
-      req.drive_mask  = 32'h0000_00FF;
+      req.drive_mask  = 32'hFFFF_FFFF;
       req.hold_cycles = 2;
       finish_item(req);
     end
