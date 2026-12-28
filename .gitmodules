@@ -1,3 +1,3 @@
-[submodule "rtl/neumann"]
-	path = rtl/neumann
-	url = https://github.com/biswajeet-g/neumann
+[submodule "lintsrtl/neumann"]
+path = lintsrtl/neumann
+url = https://github.com/biswajeet-g/neumann.git
