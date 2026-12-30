@@ -5,7 +5,7 @@ Winter research internship at **IIT Bhubaneswar** on verifying the **neumann** R
 | | |
 | --- | --- |
 | **Instructor** | Dr. Srinivas Boppu, Associate Professor, IIT Bhubaneswar |
-| **Timeline** | 7th December 2026 to 30th December 2026 |
+| **Timeline** | 7th December 2026 to 2nd January 2027 |
 | **Intern** | [Biswajeet Ganthia](https://github.com/biswajeet-g), 4th Year, B.Tech ECE, Silicon University |
 | **Target design** | [neumann RISC-V SoC](https://github.com/biswajeet-g/neumann) (`neumann_soc`, RV32IC + Zicsr) |
 | **Last updated** | 30th December 2026 |
