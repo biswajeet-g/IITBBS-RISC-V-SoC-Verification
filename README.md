@@ -5,9 +5,18 @@ Winter research internship at **IIT Bhubaneswar** on verifying a RISC-V System-o
 | | |
 | --- | --- |
 | **Instructor** | Dr. Srinivas Boppu, Associate Professor, IIT Bhubaneswar |
+<<<<<<< HEAD
 | **Timeline** | 7 December 2026 to 2 January 2027 |
 | **Intern** | [Biswajeet Ganthia](https://github.com/biswajeet-g), 4th Year, Silicon University |
 | **Target design** | [neumann RISC-V SoC](https://github.com/biswajeet-g/neumann) |
+=======
+| **Timeline** | 7th December 2026 to 2nd January 2027 |
+| **Intern** | [Biswajeet Ganthia](https://github.com/biswajeet-g), 4th Year, B.Tech ECE, Silicon University |
+| **Target design** | [neumann RISC-V SoC](https://github.com/biswajeet-g/neumann) (`neumann_soc`, RV32IC + Zicsr) |
+| **Last updated** | 30th December 2026 |
+
+---
+>>>>>>> febc040c96f4b4bf8274a5f89c01f5811fcadc21
 
 ## Contents
 
@@ -364,4 +373,8 @@ flowchart LR
 
 ## Acknowledgement
 
+<<<<<<< HEAD
 I thank **Dr. Srinivas Boppu**, Associate Professor, IIT Bhubaneswar, for his guidance during this internship.
+=======
+I thank **Dr. Srinivas Boppu**, Associate Professor, IIT Bhubaneswar, for his guidance and support throughout this winter internship.
+>>>>>>> febc040c96f4b4bf8274a5f89c01f5811fcadc21
