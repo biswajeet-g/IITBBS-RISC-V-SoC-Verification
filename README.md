@@ -285,7 +285,28 @@ def rd(addr): s.write(struct.pack("<BI", 0x40, addr)); return hex(int.from_bytes
 
 wr(0x80010040, 0)   # returns '90' (ACK)
 rd(0x80010004)      # read Boot Mailbox result
-```
+
+### Autonomous QSPI Flash Cold Boot (`SW15=0, SW14=0`) — Verified
+
+The `neumann` RV32IC SoC autonomously boots from the Digilent Basys 3 onboard QSPI flash (**Spansion `s25fl032p-spi-x1_x2_x4`**) with zero manual UART loading.
+
+- **Hardware Integration (`fpga_top.sv` & `basys3.xdc`):**
+  - Instantiated Xilinx `STARTUPE2` primitive inside `fpga_top.sv` to route `sdc_sck` internally to the dedicated flash clock (`CCLK`) via `.USRCCLKO`.
+  - Mapped `sdc_cs_n`, `sdc_mosi`, and `sdc_miso` to Basys 3 pins `K19`, `D18`, and `D19` (`LVCMOS33`).
+  - Rebuilt bitstream cleanly in Vivado 2024.2 (`write_bitstream Complete`, **WNS = +1.808 ns**, **WHS = +0.036 ns**, **WPWS = +4.500 ns**, 0 failing endpoints).
+
+- **Flash Image Preparation:**
+  - Converted byte-wide `Test_via_sdc/prebuilt/flash_gcd.hex` to raw binary `flash_gcd.bin` (**756 bytes**).
+  - Verified Boot ROM magic header: `0x4d55454e` (`b'NEUM'`).
+  - Programmed `flash_gcd.bin` into the onboard `s25fl032p` QSPI flash using Vivado Hardware Manager (`Program/Verify Operation successful`).
+
+- **Live Hardware Verification (`COM9`, 115200 baud):**
+  With `SW15 = DOWN`, `SW14 = DOWN` (`gpio_i[31:30] = 00`) and pressing `BTNC`:
+  | Address | Expected | Observed | Meaning |
+  |---|---|---|---|
+  | `0x8001000C` | `0xb00700aa` | `0xb00700aa` | `BOOT_STATUS = PASS` (Boot ROM validated header/length/checksum and loaded image) |
+  | `0x80010000` | `0xc0de0001` | `0xc0de0001` | `gcd.c` execution completed cleanly |
+  | `0x80011000` | `Test_via_sdc/golden/gcd.golden` | **32/32 exact match (`True`)** | All 32 RV32I Stein GCD results verified bit-for-bit on silicon |
 
 ## 9. Tools used
 
